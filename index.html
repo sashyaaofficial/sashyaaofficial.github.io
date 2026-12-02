@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
 <title>Sashya Paudel | Event &amp; Digital Marketing, Toronto</title>
 <meta name="description" content="Sashya Paudel, Toronto event marketing professional. 15+ events since 2024, from a 110-ticket flagship at TELUS Harbour to a 130-guest Toronto Tech Week mixer.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,7 +15,7 @@
    PICTURE: real event photography, one hero collage
    COLOUR and TYPE: white ground, near-black ink, deep plum accent, muted gold labels; Fraunces + Inter
    LAYOUT: one 1120px column, consistent section rhythm, cards with equal heights */
-:root{--bg:#fff;--soft:#F6F4F9;--ink:#111014;--mute:#5C5A63;--line:#E7E5EA;--acc:#3B1F5E;--gold:#8C6B3B;
+:root{color-scheme:light;--bg:#fff;--soft:#F6F4F9;--ink:#111014;--mute:#5C5A63;--line:#E7E5EA;--acc:#3B1F5E;--gold:#8C6B3B;
   --serif:"Fraunces",Georgia,"Times New Roman",serif;--sans:"Inter","Segoe UI",Helvetica,Arial,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
@@ -65,9 +66,10 @@ nav .cv{color:#fff!important;background:var(--ink);padding:8px 18px;border-radiu
 .pics .p1{grid-column:1/3}
 .pics figure img{width:100%;height:100%!important;object-fit:cover}
 .pics figcaption{position:absolute;left:10px;bottom:10px;font-size:12px;color:#fff;background:rgba(17,16,20,.65);padding:4px 10px;border-radius:8px;max-width:calc(100% - 20px)}
-.pics figure img.badge{position:absolute;top:10px;right:10px;width:min(120px,55%);height:auto!important;object-fit:contain;background:#fff;border-radius:8px;padding:5px;box-shadow:0 10px 24px -12px rgba(0,0,0,.45)}
+.pics figure img.badge{position:absolute;left:10px;top:10px;width:118px;height:auto!important;object-fit:contain;background:#fff;border-radius:8px;padding:4px;box-shadow:0 10px 22px -12px rgba(0,0,0,.45)}
+.pics figure img.badge.m-only{display:none}
 @media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:36px}}
-@media(max-width:560px){.pics{grid-template-columns:1fr;grid-template-rows:1fr;height:300px}.pics .p2,.pics .p3{display:none}.pics .p1{grid-column:auto}}
+@media(max-width:560px){.pics{grid-template-columns:1fr;grid-template-rows:1fr;height:300px}.pics .p2,.pics .p3{display:none}.pics .p1{grid-column:auto}.pics figure img.badge.m-only{display:block;width:104px}}
 
 /* proof */
 .proof{padding:0 0 72px;border-top:0}
@@ -160,6 +162,39 @@ nav .cv{color:#fff!important;background:var(--ink);padding:8px 18px;border-radiu
 .contact .btn{border-color:#fff;color:#fff}.contact .btn.pri{background:#fff;color:var(--acc)}
 footer{padding:22px 0;font-size:14px;color:var(--mute)}
 @media(max-width:620px){section{padding:60px 0}.sub-h{margin-top:40px}}
+
+/* case study dialogs */
+.card .more{font-size:14px;font-weight:600;color:var(--acc);margin-top:6px}
+dialog.cs{color-scheme:light;background:#fff;width:min(920px,calc(100% - 32px));max-width:920px;max-height:calc(100vh - 48px);max-height:calc(100dvh - 48px);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;margin:auto;inset:0;padding:0;border:0;border-radius:18px;box-shadow:0 40px 80px -30px rgba(0,0,0,.5);color:var(--ink)}
+dialog.cs::backdrop{background:rgba(17,16,20,.6);backdrop-filter:blur(3px)}
+.cs-top{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 28px;background:#fff;border-bottom:1px solid var(--line)}
+.cs-top span{font-size:13px;font-weight:600;color:var(--gold)}
+.cs-x{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:22px;line-height:1;cursor:pointer;color:var(--ink)}
+.cs-body{padding:28px 28px 36px;background:#fff;color:var(--ink)}
+.cs-body h2{font-size:clamp(26px,3.2vw,34px)}
+.cs-sum{font-size:17px;color:var(--mute);margin:12px 0 22px;max-width:62ch}
+.cs-hero{width:100%;aspect-ratio:16/8;object-fit:cover;border-radius:12px}
+.cs-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:12px;margin:22px 0 8px}
+.cs-facts div{padding:14px 16px;border-left:1px solid var(--line)}.cs-facts div:first-child{border-left:0}
+.cs-facts b{display:block;font-size:12px;color:var(--mute);font-weight:500}
+.cs-facts span{font-size:14px;font-weight:600}
+.cs-body h3{font-family:var(--sans);font-size:16px;font-weight:600;margin:28px 0 8px}
+.cs-body p,.cs-body li{font-size:15.5px}
+.cs-body ul{margin:0;padding-left:18px}.cs-body li{margin:6px 0}
+.cs-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cs-kpis div{background:var(--soft);border-radius:12px;padding:14px 16px}
+.cs-kpis b{display:block;font-family:var(--serif);font-size:26px;font-weight:600;color:var(--acc)}
+.cs-kpis span{font-size:13px;color:var(--mute)}
+.cs-gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}
+.cs-gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
+.cs-tl{list-style:none;padding:0!important;border-left:2px solid var(--line);margin-left:6px!important}
+.cs-tl li{padding-left:18px;position:relative}
+.cs-tl li::before{content:"";position:absolute;left:-7px;top:8px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid var(--acc)}
+.cs-tl b{display:inline-block;min-width:100px}
+@media(max-width:700px){.cs-tl b{display:block;min-width:0}}
+.cs-tags{display:flex;flex-wrap:wrap;gap:8px}.cs-tags span{font-size:13px;background:var(--soft);padding:5px 12px;border-radius:99px}
+.cs-learn{margin-top:28px;padding:16px 18px;border-left:3px solid var(--acc);background:var(--soft);border-radius:0 10px 10px 0}
+@media(max-width:700px){dialog.cs{width:100%;max-width:100%;max-height:100vh;max-height:100dvh;height:100vh;height:100dvh;border-radius:0;margin:0}.cs-facts,.cs-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.cs-facts div:nth-child(3){border-left:0}.cs-facts div:nth-child(n+3){border-top:1px solid var(--line)}.cs-gal{grid-template-columns:repeat(2,minmax(0,1fr))}.cs-gal img:nth-child(3){display:none}.cs-body,.cs-top{padding-left:20px;padding-right:20px}}
 </style>
 </head>
 <body>
@@ -189,9 +224,9 @@ footer{padding:22px 0;font-size:14px;color:var(--mute)}
     </div>
   </div>
   <div class="pics" aria-label="Photos from events I marketed">
-    <figure class="p1"><img src="images/summer-group.jpg" alt="Full room of attendees, speakers and sponsors at the CQTA Summer Mega Event, TELUS Harbour" width="1600" height="1067" fetchpriority="high"><figcaption>CQTA Summer Mega Event · TELUS Harbour</figcaption></figure>
-    <figure class="p2"><img src="images/summer-sponsors-screen.jpg" alt="Sponsor highlight screen: TELUS, TTC Global, Parasoft, Perforce and Tricentis" width="1000" height="637"><figcaption>5 sponsors</figcaption></figure>
-    <figure class="p3"><img src="images/jul24-group.jpg" alt="Guests at a Toronto networking mixer" width="1024" height="768"><img class="badge" src="images/ttw2026-partner-badge.png" alt="Official event partner, Toronto Tech Week 2026" width="669" height="318"><figcaption>Toronto networking mixer</figcaption></figure>
+    <figure class="p1"><img src="images/summer-group.jpg" alt="Full room of attendees, speakers and sponsors at the CQTA Summer Mega Event, TELUS Harbour" width="1600" height="1067" fetchpriority="high"><img class="badge m-only" src="images/ttw2026-partner-badge.png" alt="" aria-hidden="true" width="669" height="318"><figcaption>CQTA Summer Mega Event · TELUS Harbour</figcaption></figure>
+    <figure class="p2"><img src="images/lejeune-group.jpg" alt="Guests at the Lejeune Institute launch networking event" width="1000" height="750"><figcaption>Lejeune Institute launch</figcaption></figure>
+    <figure class="p3"><img src="images/jul24-group.jpg" alt="Guests at one of my Toronto networking mixers" width="1024" height="768"><img class="badge" src="images/ttw2026-partner-badge.png" alt="Official event partner, Toronto Tech Week 2026" width="669" height="318"><figcaption>My networking series</figcaption></figure>
   </div>
 </div></header>
 
@@ -211,21 +246,21 @@ footer{padding:22px 0;font-size:14px;color:var(--mute)}
 <section id="work"><div class="wrap">
   <div class="sh"><span class="lbl">Case studies</span><h2>Three events, three different problems</h2></div>
   <div class="grid3">
-    <a class="card lift" href="#events"><img src="images/summer-hackathon.jpg" alt="Hackathon teams at the CQTA Summer Mega Event" loading="lazy" width="1000" height="663">
+    <a class="card lift" href="#case-summer" data-open="case-summer"><img src="images/summer-hackathon.jpg" alt="Hackathon teams at the CQTA Summer Mega Event" loading="lazy" width="1000" height="663">
       <div class="in"><span class="k">Flagship conference · June 2026</span><h3>A hackathon and a full-day conference on the same day</h3>
       <p><b>Problem:</b> CQTA's biggest event of the year, with a hackathon, keynotes, a panel and five sponsors at TELUS Harbour.</p>
       <p><b>What I did:</b> 50+ campaign posts, a CA$10-a-day LinkedIn ad campaign, Eventbrite ticketing and the sponsor and attendee emails.</p>
-      <p class="res"><b>110 tickets sold</b> · CA$1.72 per click vs CA$5–12 average</p></div></a>
-    <a class="card lift" href="#campaigns"><img src="images/cqta-panel.webp" alt="Executive panel at the CQTA AI adoption event" loading="lazy" width="1600" height="1066">
+      <p class="res"><b>110 tickets sold</b> · CA$1.72 per click vs CA$5–12 average</p><span class="more">Read the case study →</span></div></a>
+    <a class="card lift" href="#case-exec" data-open="case-exec"><img src="images/cqta-panel.webp" alt="Executive panel at the CQTA AI adoption event" loading="lazy" width="1600" height="1066">
       <div class="in"><span class="k">Executive panel · October 2026</span><h3>A senior room for "The Real AI Adoption Curve"</h3>
       <p><b>Problem:</b> Fill a niche room of decision-makers, not a big general audience.</p>
       <p><b>What I did:</b> A six-email Brevo countdown built on speaker spotlights from TD, BMO, Accenture, Thomson Reuters and the City of Brampton's CIO.</p>
-      <p class="res"><b>50–60 senior leaders and CEOs</b> in the room</p></div></a>
-    <a class="card lift" href="#series"><img src="images/bigbiz-lavelle-group.jpg" alt="Guests at a Big Business Networking Mixer" loading="lazy" width="1600" height="840">
+      <p class="res"><b>50–60 senior leaders and CEOs</b> in the room</p><span class="more">Read the case study →</span></div></a>
+    <a class="card lift" href="#case-series" data-open="case-series"><img src="images/bigbiz-lavelle-group.jpg" alt="Guests at a Big Business Networking Mixer" loading="lazy" width="1600" height="840">
       <div class="in"><span class="k">Event series · 2024–2026</span><h3>From a first rooftop mixer to a Toronto Tech Week partner</h3>
       <p><b>Problem:</b> Build a Toronto networking community from zero on CA$10-a-day ad budgets.</p>
       <p><b>What I did:</b> Branding, promo videos, ticketing ads, venue bookings and hosting for every event.</p>
-      <p class="res"><b>80+ guests per mixer, 130+ at Toronto Tech Week</b></p></div></a>
+      <p class="res"><b>80+ guests per mixer, 130+ at Toronto Tech Week</b></p><span class="more">Read the case study →</span></div></a>
   </div>
 </div></section>
 
@@ -378,6 +413,149 @@ const ul=document.getElementById("logos");
 L.forEach(([s,n])=>{const li=document.createElement("li");const im=new Image();im.alt=n;im.loading="lazy";
   im.onerror=()=>{const sp=document.createElement("span");sp.textContent=n;im.replaceWith(sp)};im.src="images/logos/"+s+".svg";li.appendChild(im);ul.appendChild(li)});
 document.querySelectorAll("video").forEach(v=>v.addEventListener("play",()=>document.querySelectorAll("video").forEach(o=>{if(o!==v)o.pause()})));
+}
+</script>
+
+<dialog class="cs" id="case-summer" aria-labelledby="t-summer">
+  <div class="cs-top"><span>Case study 1 of 3 · Flagship conference</span><button class="cs-x" type="button" aria-label="Close case study">&times;</button></div>
+  <div class="cs-body">
+    <h2 id="t-summer">CQTA Summer Mega Event: a hackathon and a full-day conference on the same day</h2>
+    <p class="cs-sum">How I marketed the Canadian Quality &amp; Testing Association's biggest event of the year to a niche audience of quality engineering leaders, with five sponsors to look after at the same time.</p>
+    <img class="cs-hero" src="images/summer-group.jpg" alt="Full room of attendees at the CQTA Summer Mega Event" loading="lazy" width="1600" height="1067">
+    <div class="cs-facts"><div><b>Client</b><span>CQTA</span></div><div><b>Date</b><span>June 29, 2026</span></div><div><b>Venue</b><span>TELUS Harbour, Toronto</span></div><div><b>My role</b><span>Event Marketing Lead</span></div></div>
+
+    <h3>Context</h3>
+    <p>"AI in Canadian TestOps and DevOps: What's real, what's not?" ran from 11 AM to 7 PM, then an after-hours reception. The guest of honour was Hesham Fahmy, EVP, COO and CIO of TELUS, with keynotes from Canada Life and TCS, a leadership panel, and judges and mentors from BMO, TELUS, CIBC, TD, Accenture, Moneris and Digy4.</p>
+
+    <h3>The challenge</h3>
+    <ul>
+      <li>Five formats in one day: a hackathon, B2B mentorship sessions, two keynotes, a panel and prize distribution, each needing its own message.</li>
+      <li>Five sponsors (TELUS, Tricentis, Parasoft, Perforce and TTC Global), each expecting visibility before, during and after the event.</li>
+      <li>A small, specialised audience that only responds to relevant speakers and peers, on a limited ad budget.</li>
+    </ul>
+
+    <h3>What I did</h3>
+    <ul>
+      <li><b>Social campaign:</b> planned and designed 50+ posts: guest of honour, panelists, mentors, judges, sponsors, then urgency posts such as "early birds sold out".</li>
+      <li><b>Paid ads:</b> a four-week LinkedIn campaign (June 3–30) at CA$10 a day, targeted at quality engineering and tech leaders and driving to the event page.</li>
+      <li><b>Ticketing:</b> ran Eventbrite, including ticket tiers and an after-hours RSVP with its own promo code.</li>
+      <li><b>Sponsor emails:</b> complimentary ticket emails to each sponsor and co-marketing emails with Parasoft, Perforce, TTC Global and Tricentis.</li>
+      <li><b>Attendee emails:</b> an update with the agenda, hackathon timing and B2B sessions, then a thank-you with photos and a feedback form.</li>
+      <li><b>Wrap-up:</b> personal thank-you notes to sponsors and speakers, and a post-event report for CQTA.</li>
+    </ul>
+
+    <h3>Results</h3>
+    <div class="cs-kpis"><div><b>110</b><span>tickets sold on Eventbrite</span></div><div><b>CA$1.72</b><span>cost per click vs CA$5–12 LinkedIn average</span></div><div><b>0.67%</b><span>click-through rate vs 0.39–0.65% average</span></div><div><b>44,914</b><span>organic impressions during the campaign</span></div></div>
+    <p style="margin-top:12px" class="muted">Paid campaign: CA$268 spend, 23,374 impressions and 156 clicks. CQTA renewed my engagement for its 2027 and 2028 events.</p>
+
+    <div class="cs-gal"><img src="images/summer-hackathon.jpg" alt="Hackathon teams at work" loading="lazy" width="1000" height="663"><img src="images/summer-panel.jpg" alt="Leadership panel on stage" loading="lazy" width="1200" height="679"><img src="images/summer-booth-perforce.jpg" alt="Perforce sponsor booth" loading="lazy" width="1000" height="704"></div>
+
+    <h3>Tools</h3>
+    <div class="cs-tags"><span>Eventbrite</span><span>LinkedIn Ads</span><span>Brevo</span><span>HubSpot</span><span>Canva</span></div>
+    <p class="cs-learn"><b>What this shows:</b> I can run a multi-format event with several sponsors and still keep the campaign simple, measured and on budget.</p>
+  </div>
+</dialog>
+
+<dialog class="cs" id="case-exec" aria-labelledby="t-exec">
+  <div class="cs-top"><span>Case study 2 of 3 · Executive panel</span><button class="cs-x" type="button" aria-label="Close case study">&times;</button></div>
+  <div class="cs-body">
+    <h2 id="t-exec">"The Real AI Adoption Curve": filling a senior room, not a big one</h2>
+    <p class="cs-sum">For this event the goal was quality over volume: decision-makers who would value an honest conversation about the wins, failures and costs of AI.</p>
+    <img class="cs-hero" src="images/cqta-panel.webp" alt="Executive panel at The Real AI Adoption Curve" loading="lazy" width="1600" height="1066">
+    <div class="cs-facts"><div><b>Client</b><span>CQTA</span></div><div><b>Date</b><span>October 1, 2026</span></div><div><b>Venue</b><span>C Banquets, Mississauga</span></div><div><b>My role</b><span>Event Marketing Lead</span></div></div>
+
+    <h3>Context</h3>
+    <p>A 1–5 PM programme with speakers from Digy4, TD and TTC Global, an MC from Accenture, and panelists from Accenture, BMO, TTC Global and Thomson Reuters. The special guest was the CIO of the City of Brampton, and Invest Mississauga was the gold sponsor.</p>
+
+    <h3>The challenge</h3>
+    <ul>
+      <li>Senior leaders ignore generic event promotion. They come for the people in the room.</li>
+      <li>The final push had to happen in the last week, when most senior people decide.</li>
+    </ul>
+
+    <h3>What I did</h3>
+    <ul>
+      <li><b>Speaker-led positioning:</b> built every message around who would be in the room, not the event itself.</li>
+      <li><b>Six-email countdown in Brevo</b>, sent to segmented lists of past attendees, prospects, speakers and sponsors:</li>
+    </ul>
+    <ul class="cs-tl">
+      <li><b>4 days out</b> Announcement</li>
+      <li><b>3 days out</b> Special guest: "The CIO of Brampton is coming. Are you?"</li>
+      <li><b>2 days out</b> Full lineup, with eight speaker cards grouped by role</li>
+      <li><b>1 day out</b> Last chance</li>
+      <li><b>Event morning</b> Day-of reminder</li>
+      <li><b>Event night</b> Thank you</li>
+    </ul>
+    <ul>
+      <li><b>Social spotlights</b> for the special guest, each panelist and the gold sponsor, so the event stayed in people's feeds.</li>
+      <li><b>A two-minute promo video</b> cut from past CQTA footage and posted on LinkedIn.</li>
+      <li><b>A community discount code</b> placed above the fold in every email.</li>
+    </ul>
+
+    <h3>Results</h3>
+    <div class="cs-kpis"><div><b>50–60</b><span>senior leaders and CEOs in the room</span></div><div><b>6</b><span>automated emails in the countdown</span></div><div><b>8</b><span>speakers and panelists promoted</span></div><div><b>1</b><span>gold sponsor delivered</span></div></div>
+
+    <div class="cs-gal"><img src="images/cqta-keynote.webp" alt="Keynote at the October event" loading="lazy" width="1000" height="667"><img src="images/cqta-group.webp" alt="Group photo at the October event" loading="lazy" width="1000" height="750"><img src="images/cqta-post-special-guest.jpg" alt="Special guest social post" loading="lazy" width="900" height="900"></div>
+
+    <h3>Tools</h3>
+    <div class="cs-tags"><span>Brevo</span><span>HubSpot</span><span>Eventbrite</span><span>LinkedIn</span><span>Canva</span><span>Video editing</span></div>
+    <p class="cs-learn"><b>What this shows:</b> I can market to executives, where the right 50 people matter more than 500 sign-ups.</p>
+  </div>
+</dialog>
+
+<dialog class="cs" id="case-series" aria-labelledby="t-series">
+  <div class="cs-top"><span>Case study 3 of 3 · Event series</span><button class="cs-x" type="button" aria-label="Close case study">&times;</button></div>
+  <div class="cs-body">
+    <h2 id="t-series">From a first rooftop mixer to an official Toronto Tech Week partner</h2>
+    <p class="cs-sum">How I built a Toronto networking community for founders, tech professionals and investors, event by event, on ad budgets of CA$10 a day.</p>
+    <img class="cs-hero" src="images/bigbiz-lavelle-group.jpg" alt="Guests at a Big Business Networking Mixer" loading="lazy" width="1600" height="840">
+    <div class="cs-facts"><div><b>Organiser</b><span>BL Digital and Creatives</span></div><div><b>Period</b><span>July 2024 – Oct 2026</span></div><div><b>Venues</b><span>Lavelle, Parc Ave, Soluna</span></div><div><b>My role</b><span>Marketing Lead and host</span></div></div>
+
+    <h3>The challenge</h3>
+    <ul>
+      <li>No existing audience, no brand and almost no budget.</li>
+      <li>Every event had to sell tickets and also grow the community for the next one.</li>
+    </ul>
+
+    <h3>How it grew</h3>
+    <ul class="cs-tl">
+      <li><b>Jul 25, 2024</b> First event: a rooftop mixer for founders, tech professionals and investors</li>
+      <li><b>Nov 30, 2024</b> Big Business Networking Mixer launches at Lavelle; the first sells out</li>
+      <li><b>Mar 27, 2025</b> Lejeune Institute launch, a Black Founders and Entrepreneurs networking event</li>
+      <li><b>Apr 23, 2026</b> AI, Tech and Startups mixer at Parc Ave</li>
+      <li><b>May 28, 2026</b> Official Toronto Tech Week partner event at Soluna, 130+ guests</li>
+      <li><b>Oct 8, 2026</b> AI in Real Estate, Construction and Trade mixer at Soluna, 90+ guests</li>
+    </ul>
+
+    <h3>What I did</h3>
+    <ul>
+      <li><b>Brand and campaigns:</b> designed the event brand and social campaigns for each series.</li>
+      <li><b>Video:</b> promo videos (a venue walk-through and a phone-call-style teaser) and highlight reels to sell the next event.</li>
+      <li><b>Paid ads:</b> traffic campaigns at CA$10 a day in the 9–10 days before each event, sent straight to the ticket page.</li>
+      <li><b>Operations:</b> ticketing, venue bookings and dates with venue managers, and hosting on the night.</li>
+    </ul>
+
+    <h3>Results</h3>
+    <div class="cs-kpis"><div><b>100+</b><span>registrations per event</span></div><div><b>130+</b><span>guests at the Toronto Tech Week mixer</span></div><div><b>CA$0.73</b><span>average cost per click on ticket ads</span></div><div><b>1.42%</b><span>average click-through rate</span></div></div>
+    <p style="margin-top:12px" class="muted">Three mixers' ads: CA$320 total spend, 30,826 impressions and 437 clicks to ticket pages. Big Business mixers drew 80+ guests each.</p>
+
+    <div class="cs-gal"><img src="images/jul24-rooftop.jpg" alt="The first rooftop mixer, July 2024" loading="lazy" width="1024" height="768"><img src="images/lejeune-group.jpg" alt="Lejeune Institute launch guests" loading="lazy" width="1000" height="750"><img src="images/jul24-group.jpg" alt="Guests at a networking mixer" loading="lazy" width="1024" height="768"></div>
+
+    <h3>Tools</h3>
+    <div class="cs-tags"><span>Eventbrite and Luma</span><span>Meta Ads</span><span>Instagram and LinkedIn</span><span>Canva</span><span>Video editing</span></div>
+    <p class="cs-learn"><b>What this shows:</b> I can start an event programme from zero, grow it with small budgets, and handle everything from the first post to the night itself.</p>
+  </div>
+</dialog>
+<script>
+{
+const open=id=>{const d=document.getElementById(id);if(!d||d.open)return;d.showModal();document.documentElement.style.overflow="hidden";d.querySelector(".cs-body").scrollTop=0;d.scrollTop=0;history.replaceState(null,"","#"+id)};
+document.querySelectorAll("[data-open]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();open(a.dataset.open)}));
+document.querySelectorAll("dialog.cs").forEach(d=>{
+  d.querySelector(".cs-x").addEventListener("click",()=>d.close());
+  d.addEventListener("click",e=>{if(e.target===d)d.close()});
+  d.addEventListener("close",()=>{document.documentElement.style.overflow="";history.replaceState(null,"",location.pathname+location.search);d.querySelectorAll("video").forEach(v=>v.pause())});
+});
+if(location.hash.startsWith("#case-"))open(location.hash.slice(1));
 }
 </script>
 </body>
