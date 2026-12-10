@@ -1,562 +1,1361 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
-<title>Sashya Paudel | Event &amp; Digital Marketing, Toronto</title>
-<meta name="description" content="Sashya Paudel, Toronto event marketing professional. 15+ events since 2024, from a 110-ticket flagship at TELUS Harbour to a 130-guest Toronto Tech Week mixer.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sashya Paudel | Marketing Coordinator, Toronto</title>
+<meta name="description" content="Sashya Paudel, Toronto marketing coordinator: social media, email, content, design, events and reporting.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE: calm, confident, recruiter-first
-   IDEA: an event programme — clear running order, real photos, numbers that prove it
-   PICTURE: real event photography, one hero collage
-   COLOUR and TYPE: white ground, near-black ink, deep plum accent, muted gold labels; Fraunces + Inter
-   LAYOUT: one 1120px column, consistent section rhythm, cards with equal heights */
-:root{color-scheme:light;--bg:#fff;--soft:#F6F4F9;--ink:#111014;--mute:#5C5A63;--line:#E7E5EA;--acc:#3B1F5E;--gold:#8C6B3B;
-  --serif:"Fraunces",Georgia,"Times New Roman",serif;--sans:"Inter","Segoe UI",Helvetica,Arial,sans-serif}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
-img,video{display:block;max-width:100%;height:auto}
-a{color:inherit}
-h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.12;margin:0;letter-spacing:-.01em;text-wrap:balance}
-h2{font-size:clamp(28px,3.4vw,38px)}
-h3{font-size:20px}
-p{margin:0}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-section{padding:88px 0;border-top:1px solid var(--line)}
-.sh{margin-bottom:36px;max-width:640px}
-.lbl{display:block;font-size:13px;font-weight:600;color:var(--gold);margin-bottom:10px}
-.sh p{color:var(--mute);margin-top:12px;font-size:17px}
-.muted{color:var(--mute)}
-:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:6px}
-@media(prefers-reduced-motion:no-preference){.lift{transition:transform .2s,box-shadow .2s}.lift:hover{transform:translateY(-3px);box-shadow:0 18px 36px -24px rgba(30,10,60,.4)}}
+:root{
+  --bg:#FBFAFD; --surface:#FFFFFF; --ink:#18141F; --muted:#5E5869; --line:#E4DEEC;
+  --plum:#5B2A91; --plum-soft:#EFE7F8; --amber:#E9A72E; --amber-ink:#7A520C;
+  --display:"Bricolage Grotesque", "Segoe UI", Helvetica, Arial, sans-serif;
+  --body:"Atkinson Hyperlegible", "Segoe UI", Helvetica, Arial, sans-serif;
+  color-scheme:light;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--body);
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+a{color:var(--plum)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;letter-spacing:-.02em;margin-bottom:.5rem}
+.lede{color:var(--muted);max-width:62ch;margin:0 0 2rem}
+section{padding:80px 0;border-top:1px solid var(--line)}
 
 /* nav */
-nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.mark{font-family:var(--serif);font-weight:600;font-size:19px;text-decoration:none}
-nav ul{display:flex;align-items:center;gap:24px;list-style:none;margin:0;padding:0}
-nav ul a{text-decoration:none;font-size:15px;color:var(--mute)}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+nav .mark{font-family:var(--display);font-weight:800;text-decoration:none;color:var(--ink);font-size:1.1rem}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+nav ul a{color:var(--muted);text-decoration:none;font-size:.95rem}
 nav ul a:hover{color:var(--ink)}
-nav .cv{color:#fff!important;background:var(--ink);padding:8px 18px;border-radius:99px}
-@media(max-width:760px){nav ul li:not(:last-child){display:none}}
-
-/* buttons */
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:99px;border:1.5px solid var(--ink);font-weight:600;font-size:15px;text-decoration:none}
-.btn.pri{background:var(--ink);color:#fff}
+@media (max-width:720px){nav ul{display:none}}
 
 /* hero */
-.hero{padding:64px 0 48px;border-top:0}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:center}
-.avail{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;padding:6px 14px;border:1px solid var(--line);border-radius:99px}
-.avail i{width:8px;height:8px;border-radius:50%;background:#2E9E5B}
-.hero h1{font-size:clamp(40px,5.4vw,64px);line-height:1.03;margin:20px 0}
-.hero h1 em{color:var(--acc)}
-.hero .sub{font-size:18px;color:var(--mute);max-width:46ch}
-.hero .sub b{color:var(--ink);font-weight:600}
-.roles{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:20px 0 28px;font-size:14px;color:var(--mute)}
-.roles span{background:var(--soft);color:var(--ink);padding:5px 12px;border-radius:99px}
-.pics{position:relative;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1.35fr 1fr;gap:12px;height:clamp(380px,40vw,500px)}
-.pics figure{margin:0;position:relative;border-radius:14px;overflow:hidden;background:var(--soft)}
-.pics .p1{grid-column:1/3}
-.pics figure img{width:100%;height:100%!important;object-fit:cover}
-.pics figcaption{position:absolute;left:10px;bottom:10px;font-size:12px;color:#fff;background:rgba(17,16,20,.65);padding:4px 10px;border-radius:8px;max-width:calc(100% - 20px)}
-.pics figure img.badge{position:absolute;left:10px;top:10px;width:118px;height:auto!important;object-fit:contain;background:#fff;border-radius:8px;padding:4px;box-shadow:0 10px 22px -12px rgba(0,0,0,.45)}
-.pics figure img.badge.m-only{display:none}
-@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:36px}}
-@media(max-width:560px){.pics{grid-template-columns:1fr;grid-template-rows:1fr;height:300px}.pics .p2,.pics .p3{display:none}.pics .p1{grid-column:auto}.pics figure img.badge.m-only{display:block;width:104px}}
+.hero{padding:72px 0 64px;border-top:0}
+.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,6.6vw,4.8rem);font-weight:800;letter-spacing:-.035em}
+.hero .who{font-size:1.05rem;color:var(--muted);margin:0 0 18px}
+.hero .who strong{color:var(--ink)}
+.hero p.sub{font-size:1.2rem;max-width:44ch;margin:22px 0 30px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--plum)}
+.btn.primary{background:var(--plum);color:var(--bg)}
+.btn.ghost{color:var(--plum)}
+.btn:hover{filter:brightness(1.08)}
 
-/* proof */
-.proof{padding:0 0 72px;border-top:0}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:14px}
-.stat{padding:24px 22px;border-left:1px solid var(--line)}
+/* ticket */
+.ticket{background:var(--surface);border:1px solid var(--line);border-radius:18px;display:grid;grid-template-columns:1fr 92px;
+  box-shadow:0 24px 50px -30px rgba(60,20,100,.45);overflow:hidden;position:relative}
+.ticket .main{padding:26px 24px}
+.ticket .stub{border-left:2px dashed var(--line);display:flex;align-items:center;justify-content:center;background:var(--plum-soft)}
+.ticket .stub span{writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--display);font-weight:800;font-size:1.5rem;color:var(--plum);letter-spacing:.02em}
+.ticket .ev{font-family:var(--display);font-weight:600;font-size:1.25rem;margin:0 0 4px}
+.ticket .meta{color:var(--muted);font-size:.92rem;margin:0 0 22px}
+.cap{display:flex;justify-content:space-between;font-size:.9rem;margin-bottom:8px}
+.cap b{font-family:var(--display);font-size:1.6rem;line-height:1}
+.bar{height:12px;border-radius:99px;background:var(--plum-soft);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--plum),var(--amber));border-radius:99px;transition:width 1.8s cubic-bezier(.2,.8,.2,1)}
+.soldout{margin-top:16px;display:inline-block;padding:6px 12px;border:2px solid var(--amber);color:var(--amber-ink);border-radius:8px;font-weight:700;
+  transform:rotate(-4deg) scale(.6);opacity:0;transition:all .4s cubic-bezier(.3,1.6,.5,1) 1.7s}
+.ticket.go .soldout{opacity:1;transform:rotate(-4deg) scale(1)}
+@media (max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+@media (max-width:520px){.ticket{grid-template-columns:1fr 62px}.ticket .stub span{font-size:1.1rem}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.stat{padding:26px 22px;border-left:1px solid var(--line)}
 .stat:first-child{border-left:0}
-.stat b{display:block;font-family:var(--serif);font-weight:600;font-size:clamp(28px,3vw,36px);line-height:1.1}
-.stat span{font-size:14px;color:var(--mute)}
-@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}}
-.logos{margin-top:44px;text-align:center}
-.logos p{font-size:14px;color:var(--mute);margin-bottom:18px}
-.logos ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 36px}
-.logos li{height:32px;display:flex;align-items:center}
-.logos img{max-height:28px;max-width:120px;width:auto;filter:grayscale(1);opacity:.7}
-.logos span{font-family:var(--serif);font-weight:600;font-size:18px;color:#77757D;white-space:nowrap}
+.stat b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(1.7rem,3.4vw,2.4rem);color:var(--plum);line-height:1.1}
+.stat span{color:var(--muted);font-size:.95rem}
+@media (max-width:760px){.stats{grid-template-columns:1fr 1fr}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}}
 
-/* cards */
-.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-@media(max-width:900px){.grid3,.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:620px){.grid3,.grid2,.grid4{grid-template-columns:minmax(0,1fr)}}
-.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;text-decoration:none;color:inherit}
-.card>img{width:100%;aspect-ratio:16/10;object-fit:cover}
-.ttw{aspect-ratio:16/10;background:#111014;display:grid;place-items:center;padding:24px}.ttw img{width:78%;max-width:240px}
-.card .in{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
-.card .k{font-size:13px;font-weight:600;color:var(--gold)}
-.card p{font-size:15px;color:var(--mute)}
-.card p b{color:var(--ink);font-weight:600}
-.card .res{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-size:15px;color:var(--ink)}
-.card .res b{color:var(--acc)}
+/* funnel */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:18px;counter-reset:s}
+.step{appearance:none;border:2px solid var(--line);background:var(--surface);color:var(--ink);border-radius:14px;padding:16px 14px;text-align:left;cursor:pointer;font:inherit;position:relative}
+.step small{display:block;color:var(--muted);font-size:.82rem}
+.step strong{font-family:var(--display);font-size:1.05rem}
+.step[aria-selected="true"]{border-color:var(--plum);background:var(--plum-soft)}
+.step:hover{border-color:var(--plum)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px;display:grid;grid-template-columns:1.2fr 1fr;gap:32px;min-height:270px}
+.panel h3{font-size:1.5rem;margin-bottom:10px}
+.panel ul{margin:0;padding-left:20px}
+.panel li{margin-bottom:6px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tools span{font-size:.85rem;padding:4px 10px;border-radius:99px;background:var(--plum-soft);color:var(--plum);font-weight:700}
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 12px 18px}
+.timeline li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--surface);border:2px solid var(--plum)}
+.timeline li b{display:block;font-size:.9rem;color:var(--muted);font-weight:400}
+.note{color:var(--muted);font-size:.95rem}
+@media (max-width:860px){.steps{grid-template-columns:1fr 1fr}.panel{grid-template-columns:1fr}}
 
-/* feature (CQTA) */
-.feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
-.feature img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
-.feature ul{margin:14px 0 0;padding-left:18px;color:var(--ink)}
-.feature li{margin:6px 0}
-.meta{font-size:15px;color:var(--mute);margin-top:6px}
-.result{margin-top:18px;padding:14px 16px;background:var(--soft);border-radius:10px;font-size:15px}
-.result b{color:var(--acc)}
-@media(max-width:820px){.feature{grid-template-columns:minmax(0,1fr);gap:24px}}
-.sub-h{font-family:var(--serif);font-size:22px;font-weight:600;margin:56px 0 16px}
+/* growth */
+.growth{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:end}
+.bars{display:flex;gap:28px;align-items:flex-end;height:260px;padding:20px;background:var(--surface);border:1px solid var(--line);border-radius:16px}
+.col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.col .b{width:100%;max-width:120px;border-radius:10px 10px 4px 4px;background:var(--plum-soft);height:0;transition:height 1.4s cubic-bezier(.2,.8,.2,1)}
+.col.after .b{background:linear-gradient(180deg,var(--amber),var(--plum))}
+.col b{font-family:var(--display);font-size:1.6rem;margin-top:10px}
+.col span{color:var(--muted);font-size:.9rem}
+.eng{display:grid;gap:12px}
+.eng div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:flex;justify-content:space-between;align-items:baseline}
+.eng b{font-family:var(--display);font-size:1.7rem;color:var(--plum)}
+@media (max-width:760px){.growth{grid-template-columns:1fr}}
 
-/* tables */
-.tbl{width:100%;border-collapse:collapse;font-size:15px}
-.tbl th{text-align:left;font-weight:600;font-size:13px;color:var(--mute);padding:10px 12px;border-bottom:1px solid var(--line)}
-.tbl td{padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top}
-.tbl td.n,.tbl th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
-.tbl .d{white-space:nowrap;font-weight:600}
-.tbl tfoot td{font-weight:600;border-bottom:0}
-.scroll{overflow-x:auto}
-@media(max-width:620px){.stack thead{display:none}.stack tr{display:grid;padding:12px 0;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}.stack td.n{text-align:left}}
+/* work */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.filters button{font:inherit;font-weight:700;font-size:.92rem;padding:8px 16px;border-radius:99px;border:2px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.work{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.case{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.case .ph{aspect-ratio:16/9;background:repeating-linear-gradient(-45deg,var(--plum-soft),var(--plum-soft) 12px,transparent 12px,transparent 24px);
+  display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.88rem;border-bottom:1px solid var(--line)}
+.case .in{padding:22px}
+.case .banner{display:block;overflow:hidden;border-bottom:1px solid var(--line);border-radius:12px}
+.case .banner img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;transition:transform .5s ease}
+.case .banner:hover img{transform:scale(1.03)}
+.case h3{font-size:1.3rem;margin-bottom:6px}
+.case .where{color:var(--muted);font-size:.92rem;margin:0 0 12px}
+.case details{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+.case summary{cursor:pointer;font-weight:700;color:var(--plum)}
+.case[hidden]{display:none}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chips span{font-size:.8rem;border:1px solid var(--line);border-radius:99px;padding:2px 9px;color:var(--muted)}
+@media (max-width:760px){.work{grid-template-columns:1fr}}
 
-/* videos */
-.reels{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
-.reels figure{margin:0}
-.reels video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;background:#000}
-.reels figcaption{font-size:14px;color:var(--mute);margin-top:8px}
-@media(max-width:900px){.reels{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:560px){.reels{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* path */
+.path{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;position:relative}
+.path li{border-top:3px solid var(--plum);padding-top:14px}
+.path li b{font-family:var(--display);font-size:1.4rem;display:block}
+.path li span{display:block;font-weight:700;margin:4px 0}
+.path li p{margin:0;color:var(--muted);font-size:.95rem}
+@media (max-width:860px){.path{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.path{grid-template-columns:1fr}}
 
-/* campaigns */
-.panel{border:1px solid var(--line);border-radius:14px;padding:24px}
-.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:16px 0 4px}
-.kpis b{display:block;font-family:var(--serif);font-size:26px;font-weight:600}
-.kpis span{font-size:13px;color:var(--mute)}
-@media(max-width:620px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.mail{margin:0}
-.mail .frame{height:420px;overflow:auto;border:1px solid var(--line);border-radius:12px;background:var(--soft)}
-.mail .frame img{width:100%}
-.mail figcaption{margin-top:10px;font-size:14px;color:var(--mute)}
-.mail figcaption b{display:block;color:var(--ink);font-weight:600}
-.steps{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;font-size:14px}
-.steps span{background:var(--soft);padding:6px 12px;border-radius:99px}
-.posts img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.skills h3{font-size:1.1rem;margin-bottom:8px;color:var(--plum)}
+.skills ul{margin:0;padding-left:18px;color:var(--ink)}
+@media (max-width:860px){.skills{grid-template-columns:1fr 1fr}}
 
+/* contact */
+.contact{background:var(--plum);color:#fff;border-radius:22px;padding:48px;display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:center}
+.contact h2{color:#fff}
+.contact p{color:#EDE3F8;margin:0}
+.contact .btn{border-color:#fff}
+.contact .btn.primary{background:#fff;color:#3E1A66}
+.contact .btn.ghost{color:#fff}
+
+@media (max-width:760px){.contact{grid-template-columns:1fr;padding:32px}}
+footer{padding:36px 0 48px;color:var(--muted);font-size:.9rem}
+
+
+/* v2 additions */
+.avail{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.92rem;padding:6px 14px;border-radius:99px;background:var(--plum-soft);color:var(--plum);margin-bottom:18px}
+.avail i{width:9px;height:9px;border-radius:50%;background:#2E9E5B;display:inline-block}
+.deep{display:grid;grid-template-columns:1fr 1.15fr;gap:32px;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-bottom:22px}
+.deep>.ph{min-height:300px;height:100%;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--line);background:repeating-linear-gradient(-45deg,var(--plum-soft),var(--plum-soft) 12px,transparent 12px,transparent 24px);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.9rem}
+.deep .in{padding:30px 30px 30px 0}
+.deep h3{font-size:1.6rem;margin-bottom:6px}
+.deep .where{color:var(--muted);font-size:.95rem;margin:0}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:16px 0;font-size:.95rem}
+.facts dt{color:var(--muted)}
+.facts dd{margin:0;font-weight:700}
+.deep h4{font-family:var(--display);font-size:1rem;margin:16px 0 6px}
+.deep ul{margin:0;padding-left:20px}
+.result{margin-top:16px;padding:14px 16px;border-radius:12px;background:var(--plum-soft)}
+.result b{color:var(--plum)}
+.todo{display:inline-block;font-size:.78rem;font-weight:700;padding:2px 8px;border-radius:6px;background:#FFF1D6;color:#7A520C;margin-left:4px;vertical-align:middle}
+
+.slot{border:2px dashed var(--line);background:transparent}
+.slot .in p{color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gallery figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.gallery .ph{aspect-ratio:4/3;border-bottom:1px solid var(--line);background:repeating-linear-gradient(-45deg,var(--plum-soft),var(--plum-soft) 12px,transparent 12px,transparent 24px);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.88rem}
+.gallery figcaption{padding:12px 14px;font-weight:700;font-size:.95rem}
+.gallery figcaption span{display:block;font-weight:400;color:var(--muted);font-size:.85rem}
+.hero h1{font-size:clamp(2.4rem,5.6vw,4.2rem)}
+@media (max-width:860px){.deep{grid-template-columns:1fr;gap:0}.deep>.ph{min-height:200px;border-right:0;border-bottom:1px solid var(--line)}.deep .in{padding:24px}.gallery{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.gallery{grid-template-columns:1fr}}
+
+
+/* process artifacts */
+.process{grid-column:1/-1;border-top:1px solid var(--line);padding:24px 30px 28px}
+.process h4{font-family:var(--display);font-size:1.05rem;margin:0 0 4px}
+.process>p{color:var(--muted);font-size:.95rem;margin:0 0 16px}
+.track{display:grid;grid-template-columns:repeat(6,1fr);gap:0;position:relative}
+.track::before{content:"";position:absolute;left:8px;right:8px;top:9px;height:2px;background:var(--line)}
+.track div{position:relative;padding:28px 10px 0 0;font-size:.9rem}
+.track div::before{content:"";position:absolute;left:0;top:2px;width:16px;height:16px;border-radius:50%;background:var(--surface);border:3px solid var(--plum)}
+.track div.hot::before{border-color:var(--amber);background:var(--amber)}
+.track b{display:block;font-size:.82rem;color:var(--muted);font-weight:400}
+.flow{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
+.flow div{flex:1 1 140px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--bg);font-size:.92rem}
+.flow div strong{display:block;font-family:var(--display);font-size:1rem}
+.flow div span{color:var(--muted);font-size:.85rem}
+.flow div.end{border-color:var(--plum);background:var(--plum-soft)}
+.stages4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.stages4 figure{margin:0}
+.stages4 .ph{aspect-ratio:4/3;border-radius:10px;border:1px solid var(--line);background:repeating-linear-gradient(-45deg,var(--plum-soft),var(--plum-soft) 10px,transparent 10px,transparent 20px);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.82rem}
+.stages4 figcaption{font-weight:700;font-size:.9rem;margin-top:8px}
+.stages4 .dshot{display:block;overflow:hidden;border-radius:10px;border:1px solid var(--line)}
+.stages4 .dshot img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:top;transition:transform .5s ease}
+.stages4 .dshot:hover img{transform:scale(1.03)}
+.deep>.ph{position:relative}
+.deep>.mail{position:relative;display:block;min-height:440px;background:var(--plum-soft);border-right:1px solid var(--line);overflow:hidden}
+.mail .frame{position:absolute;top:32px;left:50%;transform:translateX(-50%);width:min(78%,360px);bottom:0;overflow:hidden;border-radius:12px 12px 0 0;box-shadow:0 18px 40px -20px rgba(60,20,100,.55);background:#fff}
+.mail .frame img{display:block;width:100%;height:auto;transition:transform 6s ease}
+.mail:hover .frame img,.mail:focus-visible .frame img{transform:translateY(calc(-100% + var(--fh,400px)))}
+.mail::after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(transparent,var(--plum-soft));pointer-events:none}
+.mail .stubtag{z-index:1}
+@media (max-width:860px){.deep>.mail{min-height:420px;border-right:0;border-bottom:1px solid var(--line)}}
+@media (prefers-reduced-motion:reduce){.mail .frame img{transition:none}.mail:hover .frame img{transform:none}}
+.stubtag{position:absolute;left:18px;bottom:18px;display:flex;background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 10px 24px -16px rgba(60,20,100,.5);font-size:.82rem;color:var(--ink)}
+.stubtag span{padding:8px 12px}
+.stubtag b{padding:8px 10px;border-left:2px dashed var(--line);background:var(--plum-soft);color:var(--plum);font-family:var(--display)}
+@media (max-width:860px){.process{padding:20px 24px 24px}.track{grid-template-columns:1fr 1fr 1fr;row-gap:16px}.track::before{display:none}.stages4{grid-template-columns:1fr 1fr}}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* ===== Clean white theme ===== */
+:root{--bg:#FFFFFF;--surface:#FFFFFF;--ink:#141218;--muted:#6B6775;--line:#ECEAF0;
+  --plum:#5B2A91;--plum-soft:#F6F3FA;--teal:#0E7C7B;--rose:#B23A6F;--indigo:#3346A8;--gold:#A86B00;}
+
+body{letter-spacing:.003em}
+section{padding:96px 0;border-top:0}
+section+section{border-top:1px solid var(--line)}
+nav{background:color-mix(in srgb,var(--bg) 92%,transparent)}
+h2{font-weight:600;letter-spacing:-.025em;color:var(--plum)}
+.hero h1{font-weight:600;letter-spacing:-.04em}
+.hero h1 .role{color:var(--plum)}
+.avail{background:transparent;border:1px solid var(--line);color:var(--ink);font-weight:400}
+.btn{border-width:1.5px}
+.btn.primary{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.btn.ghost{color:var(--ink);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--ink)}
+/* ticket: white, hairline, no heavy shadow */
+.ticket{box-shadow:0 1px 0 var(--line),0 30px 60px -45px rgba(20,18,24,.35);border-radius:14px}
+.ticket .stub{background:var(--bg)}
+.ticket .stub span{color:var(--rose);font-weight:600}
+.bar{background:var(--line);height:6px}
+.bar i{background:var(--plum)}
+.soldout{border-color:var(--rose);color:var(--rose)}
+/* stats: colourful numbers, no box */
+.stats{border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;background:transparent}
+.stat{border-left:1px solid var(--line)}
+.stat b{font-weight:600}
+.stat:nth-child(1) b{color:var(--plum)} .stat:nth-child(2) b{color:var(--rose)}
+.stat:nth-child(3) b{color:var(--teal)} .stat:nth-child(4) b{color:var(--indigo)}
+/* deep dives */
+.deep{border:0;border-radius:0;border-top:1px solid var(--line);padding-top:8px;gap:40px}
+.deep>.ph,.case .ph,.gallery .ph,.stages4 .ph{background:#F7F6F9;border-radius:12px;border:0}
+
+.deep>.ph{margin:24px 0;min-height:320px}
+.deep .in{padding:24px 0}
+.deep h3{font-weight:600;letter-spacing:-.02em}
+.facts dt{font-size:.85rem;text-transform:none}
+.facts dd{font-weight:400}
+.deep:nth-of-type(1) .facts dd:first-of-type{color:var(--plum)}
+.deep:nth-of-type(2) .facts dd:first-of-type{color:var(--teal)}
+.deep:nth-of-type(3) .facts dd:first-of-type{color:var(--rose)}
+.deep h4{color:var(--muted);font-weight:600;font-size:.95rem}
+.result{background:transparent;border-left:3px solid var(--plum);border-radius:0;padding:4px 0 4px 16px}
+.deep:nth-of-type(2) .result{border-color:var(--teal)} .deep:nth-of-type(2) .result b{color:var(--teal)}
+.deep:nth-of-type(3) .result{border-color:var(--rose)} .deep:nth-of-type(3) .result b{color:var(--rose)}
+.process{border-top:1px dashed var(--line);padding:24px 0 32px}
+.track div::before{border-width:2px}
+.track div.hot::before{border-color:var(--rose);background:var(--rose)}
+.flow div{background:transparent}
+.flow div.end{background:transparent;border-color:var(--teal)}
+.flow div.end strong{color:var(--teal)}
+.stubtag{box-shadow:none}
+.stubtag b{background:var(--bg);color:var(--rose)}
+/* cards, chips, filters */
+.case{border:0;border-radius:0;background:transparent}
+.case .in{padding:16px 2px 8px}
+.case h3{font-weight:600}
+.chips span{border:0;background:#F4F3F6;color:var(--muted)}
+
+.filters button{border-width:1px;font-weight:400}
+.filters button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.slot{border:1px dashed var(--line);border-radius:12px}
+.gallery figure{border:0;border-radius:0;background:transparent}
+.gallery figcaption{padding:10px 0;font-weight:600}
+/* funnel steps */
+.step{border:1px solid var(--line);border-radius:10px}
+.step[aria-selected="true"]{background:transparent;border-color:var(--plum);box-shadow:inset 0 -3px 0 var(--plum)}
+.step[aria-selected="true"] strong{color:var(--plum)}
+.panel{border:0;border-top:1px solid var(--line);border-radius:0;padding:28px 0}
+.tools span{background:transparent;border:1px solid var(--line);color:var(--ink);font-weight:400}
+/* growth */
+.bars{border:0;border-radius:0;background:transparent;border-bottom:1px solid var(--line);padding:20px 0 0}
+.col .b{background:#EEEBF2}
+.col.after .b{background:var(--teal)}
+.col.after b{color:var(--teal)}
+.eng div{border:0;border-radius:0;border-bottom:1px solid var(--line);padding:14px 0;background:transparent}
+.eng div:nth-child(1) b{color:var(--indigo)} .eng div:nth-child(2) b{color:var(--rose)}
+.eng div:nth-child(3) b{color:var(--plum)} .eng div:nth-child(4) b{color:var(--teal)}
+/* path + skills */
+.path li{border-top-width:2px}
+.path li:nth-child(1){border-color:var(--gold)} .path li:nth-child(2){border-color:var(--teal)}
+.path li:nth-child(3){border-color:var(--indigo)} .path li:nth-child(4){border-color:var(--rose)} .path li:nth-child(5){border-color:var(--plum)}
+.path li b{font-weight:600}
+.skills div:nth-child(1) h3{color:var(--plum)} .skills div:nth-child(2) h3{color:var(--teal)}
+.skills div:nth-child(3) h3{color:var(--rose)} .skills div:nth-child(4) h3{color:var(--indigo)}
+.skills h3{font-weight:600}
+/* contact: white, typographic */
+.contact{background:transparent;color:var(--ink);border-top:1px solid var(--line);border-radius:0;padding:56px 0}
+.contact h2{color:var(--plum)}
+.contact p{color:var(--muted)}
+.contact .btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.contact .btn.ghost{color:var(--ink);border-color:var(--line)}
+
+.todo{font-weight:600}
+
+
+/* always white + more colour in type */
+html,body{background:#FFFFFF;color-scheme:light}
+#work h2,#events h2{color:var(--plum)} #email h2{color:var(--teal)} #design h2{color:var(--rose)} #system h2{color:var(--teal)}
+#results h2{color:var(--indigo)} #ai h2{color:var(--teal)} #about h2{color:var(--rose)} #path h2{color:var(--gold)} #skills h2{color:var(--plum)}
+.deep:nth-of-type(1) h3{color:var(--plum)} .deep:nth-of-type(2) h3{color:var(--teal)} .deep:nth-of-type(3) h3{color:var(--rose)}
+.case:nth-child(5n+1) h3{color:var(--plum)} .case:nth-child(5n+2) h3{color:var(--teal)} .case:nth-child(5n+3) h3{color:var(--rose)}
+.case:nth-child(5n+4) h3{color:var(--indigo)} .case:nth-child(5n+5) h3{color:var(--gold)}
+.path li:nth-child(1) b{color:var(--gold)} .path li:nth-child(2) b{color:var(--teal)} .path li:nth-child(3) b{color:var(--indigo)}
+.path li:nth-child(4) b{color:var(--rose)} .path li:nth-child(5) b{color:var(--plum)}
+nav .mark{color:var(--plum)}
+
+
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:24px 0;align-content:start}
+.shots figure{margin:0;position:relative;border-radius:12px;overflow:hidden;background:#F4F3F6}
+.shots figure.big{grid-column:1/-1}
+.shots img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:3/2;max-width:100%;transition:transform .6s ease}
+.shots figure:not(.big) img{aspect-ratio:4/3}
+.shots figure:hover img{transform:scale(1.03)}
+.shots figcaption{grid-column:1/-1;font-size:.85rem;color:var(--muted)}
+.shots .stubtag{left:14px;bottom:14px}
+
+
+/* v4 additions */
+.trust{margin-top:22px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 22px;color:var(--muted);font-size:.95rem}
+.trust span{font-family:var(--display);font-weight:600;color:var(--ink);font-size:1.02rem}
+.challenge{margin:14px 0 0;padding:0;font-size:1.02rem}
+.challenge b{color:var(--muted);font-weight:600;font-size:.85rem;display:block}
+.videos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.videos figure{margin:0}
+.vbox{aspect-ratio:16/9;border-radius:12px;background:#F4F3F6;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.9rem;overflow:hidden}
+.vbox iframe,.vbox video{width:100%;height:100%;border:0;display:block}
+.videos figcaption{font-weight:600;margin-top:8px;font-size:.95rem}
+.videos.tall{grid-template-columns:repeat(3,minmax(0,260px))}
+.videos.tall .vbox{aspect-ratio:9/16;background:#111}
+.videos.tall video{object-fit:cover}
+.ai{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.ai div{border-top:2px solid var(--line);padding-top:14px}
+.ai div:nth-child(1){border-color:var(--plum)} .ai div:nth-child(2){border-color:var(--teal)}
+.ai div:nth-child(3){border-color:var(--rose)} .ai div:nth-child(4){border-color:var(--indigo)}
+.ai h3{font-size:1.15rem;margin-bottom:6px}
+.ai p{margin:0;color:var(--ink);font-size:.98rem}
+.about{display:grid;grid-template-columns:280px 1fr;gap:44px;align-items:start}
+.about .headshot{display:block;width:100%;max-width:280px;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;border-radius:14px}
+.about .ph{aspect-ratio:4/5;border-radius:14px;background:#F4F3F6;display:flex;align-items:center;justify-content:center;color:var(--muted)}
+.about p{max-width:62ch}
+.certs{margin-top:36px;border-top:1px solid var(--line);padding-top:22px}
+.certs h3{font-size:1.1rem;margin-bottom:10px;color:var(--gold)}
+.certs ul{margin:0;padding-left:18px;columns:2;column-gap:40px}
+.certs li{margin-bottom:6px}
+@media (max-width:860px){.videos{grid-template-columns:1fr}.videos.tall{grid-template-columns:repeat(3,1fr)}.ai{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.about .ph{max-width:260px}.certs ul{columns:1}}
+@media (max-width:520px){.ai{grid-template-columns:1fr}}
+
+
+/* QScreen section */
+.emailshot{position:relative;margin:24px 0}
+.emailshot .frame{display:block;height:520px;overflow:hidden;border-radius:12px;border:1px solid var(--line);background:#F5F5F5;position:relative}
+.emailshot .frame img{display:block;width:100%;height:auto;transition:transform 6s ease}
+.emailshot .frame:hover img{transform:translateY(calc(-100% + 520px))}
+.emailshot .frame::after{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;background:linear-gradient(transparent,#fff);pointer-events:none}
+.emailshot .stubtag{left:14px;bottom:14px;z-index:2}
+.emailshot .cap{font-size:.85rem;color:var(--muted);margin:10px 0 0}
+@media (prefers-reduced-motion:reduce){.emailshot .frame:hover img{transform:none}}
+@media (max-width:860px){.emailshot .frame{height:420px}.emailshot .frame:hover img{transform:translateY(calc(-100% + 420px))}}
+
+
+.shots.one{grid-template-columns:1fr}
+.shots a{display:block}
+.qsite{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.qsite a,.posts a{display:block;text-decoration:none;color:var(--ink)}
+.qsite img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--line);display:block}
+.qsite span,.posts span{display:block;font-size:.85rem;font-weight:600;margin-top:6px}
+.posts span{color:var(--muted);font-weight:400}
+.posts{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.posts img{width:100%;height:auto;aspect-ratio:1;border-radius:10px;display:block;transition:transform .3s}
+.posts a:hover img,.qsite a:hover img{transform:translateY(-3px)}
+.posts.four{grid-template-columns:repeat(4,1fr)}
+.mock{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.mock a{display:block;text-decoration:none;color:var(--ink)}
+.mock img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:12px;transition:transform .3s}
+.mock a:hover img{transform:translateY(-3px)}
+.mock span{display:block;font-size:.85rem;font-weight:600;margin-top:6px}
+@media (max-width:860px){.mock{grid-template-columns:1fr}}
+@media (max-width:860px){.posts.four{grid-template-columns:1fr 1fr}}
+.posts.pages img{aspect-ratio:612/792;border-radius:6px;border:1px solid var(--line);box-shadow:0 12px 24px -18px rgba(40,20,60,.6)}
+.stages4.three{grid-template-columns:repeat(3,1fr)}
+@media (max-width:860px){.stages4.three{grid-template-columns:1fr 1fr}}
+.carousel{max-width:520px}
+.track2{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:12px;scrollbar-width:none}
+.track2::-webkit-scrollbar{display:none}
+.track2 img{flex:0 0 100%;width:100%;height:auto;aspect-ratio:1;scroll-snap-align:start;display:block}
+.cnav{display:flex;align-items:center;gap:14px;margin-top:10px}
+.cnav button{font:inherit;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer}
+.cnav button:hover{border-color:var(--ink)}
+.count{font-size:.9rem;color:var(--muted);min-width:44px;text-align:center}
+.emailshot.nl .frame{height:560px;max-width:520px}
+.emailshot.nl .frame:hover img{transform:translateY(calc(-100% + 560px));transition:transform 14s linear}
+@media (max-width:860px){.qsite{grid-template-columns:1fr}.posts{grid-template-columns:1fr 1fr}.emailshot.nl .frame{height:420px}.emailshot.nl .frame:hover img{transform:translateY(calc(-100% + 420px))}}
+
+
+/* Featured CQTA highlight */
+.feat{display:inline-block;background:var(--plum);color:#fff;font-family:var(--display);font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;padding:6px 12px;border-radius:999px;margin:0 0 12px}
+/* ===== v3 restructure ===== */
+[hidden]{display:none!important}
+.caps{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:22px}
+.caps a{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff;transition:border-color .2s,transform .2s}
+.caps a:hover{border-color:var(--plum);transform:translateY(-2px)}
+.caps b{display:block;font-family:var(--display);font-weight:600;font-size:1rem;margin-bottom:2px}
+.caps span{display:block;color:var(--muted);font-size:.85rem;line-height:1.4}
+.caps a:nth-child(1) b{color:var(--plum)} .caps a:nth-child(2) b{color:var(--rose)} .caps a:nth-child(3) b{color:var(--teal)} .caps a:nth-child(4) b{color:var(--indigo)} .caps a:nth-child(5) b{color:var(--gold)}
+@media (max-width:860px){.caps{grid-template-columns:1fr 1fr}}
+@media (max-width:420px){.caps{grid-template-columns:1fr}}
+.subhead{font-size:1.4rem;margin:44px 0 6px}
+.seealso{margin:14px 0 0;color:var(--muted);font-size:.92rem}
+.rtag{font-size:.76rem;font-weight:700;color:var(--rose);text-transform:uppercase;letter-spacing:.08em;margin:0 0 6px}
+.muted{color:var(--muted)}
+/* CQTA runs */
+.runs-mega{display:grid;grid-template-columns:110px 1fr;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:14px;background:#fff}
+.rstub{display:flex;flex-direction:column;align-items:center;justify-content:center;border-right:2px dashed var(--line);text-align:center;padding:10px 4px}
+.rstub b{font-family:var(--display);font-size:1.15rem;color:var(--plum);line-height:1.1}
+.runs-mega .rstub b{font-size:1.6rem;color:var(--rose)}
+.rstub span{color:var(--muted);font-size:.82rem;margin-top:4px}
+.rin{padding:20px 24px}
+.rin>p{margin:0 0 10px}
+.runs-mega h5,.run h5{font-family:var(--display);font-size:1.15rem;margin:0 0 4px;line-height:1.25}
+.rwhere{color:var(--muted);font-size:.92rem}
+.rfacts{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:0;font-size:.92rem}
+.rfacts dt{color:var(--muted)} .rfacts dd{margin:0}
+.runs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.run{display:grid;grid-template-columns:80px 1fr;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.run>div:last-child{padding:12px 14px;min-width:0}
+.run h5{font-size:1rem}
+.run p{margin:0;color:var(--muted);font-size:.88rem}
+.run p.who{color:var(--ink);margin-top:4px}
+@media (max-width:640px){.runs{grid-template-columns:1fr}.runs-mega{grid-template-columns:76px 1fr}.rin{padding:16px}.rfacts{grid-template-columns:1fr}.rfacts dt{margin-top:6px}}
+/* funnel */
+.funnel-wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:36px;align-items:start}
+.funnel{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;align-items:center;gap:6px}
+.funnel li{width:100%;display:flex;justify-content:center}
+.funnel button{width:var(--w);font:inherit;cursor:pointer;border:0;color:#fff;padding:16px 12px;text-align:center;clip-path:polygon(0 0,100% 0,96% 100%,4% 100%);transition:filter .2s,transform .2s}
+.funnel li:nth-child(1) button{background:var(--plum)} .funnel li:nth-child(2) button{background:var(--rose)} .funnel li:nth-child(3) button{background:var(--teal)} .funnel li:nth-child(4) button{background:var(--indigo)} .funnel li:nth-child(5) button{background:var(--gold)}
+.funnel button b{display:block;font-family:var(--display);font-size:1.1rem}
+.funnel button span{display:block;font-size:.82rem;opacity:.9}
+.funnel button[aria-selected="false"]{filter:saturate(.35) brightness(1.15)}
+.funnel button:hover{filter:none}
+.funnel button[aria-selected="true"]{transform:scale(1.03)}
+.fpanel{border-top:3px solid var(--plum);padding-top:18px}
+.fpanel h3{font-size:1.5rem;margin-bottom:6px}
+.fpanel>p{margin:0 0 12px}
+.fpanel ul{margin:0 0 14px;padding-left:20px}
+.fpanel li{margin-bottom:5px}
+.fproof{display:flex;align-items:baseline;gap:10px;border-top:1px solid var(--line);padding-top:12px}
+.fproof b{font-family:var(--display);font-size:1.8rem;color:var(--plum);line-height:1}
+.fproof span{color:var(--muted);font-size:.92rem}
+.beyond{margin-top:48px;border-top:1px solid var(--line);padding-top:28px}
+.beyond h3{font-size:1.3rem;margin-bottom:6px}
+.beyond>p{color:var(--muted);max-width:66ch;margin:0 0 18px}
+.strat{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.strat div{border-top:2px solid var(--line);padding-top:12px}
+.strat b{display:block;font-family:var(--display);font-size:1.02rem;margin-bottom:4px}
+.strat span{font-size:.94rem}
+@media (max-width:860px){.funnel-wrap{grid-template-columns:1fr}.strat{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.strat{grid-template-columns:1fr}}
+/* outreach automation */
+.auto{border:1px solid var(--line);border-radius:18px;padding:28px;background:#fff;margin-bottom:28px}
+.auto h3,.countdown h3,.singles h3,.print h3,.aiuse h3{font-size:1.3rem;margin-bottom:6px}
+.auto>p,.countdown>p,.singles>p,.print>p{color:var(--muted);margin:0 0 18px;max-width:66ch}
+.autoflow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:12px;counter-reset:a}
+.autoflow li{position:relative;border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--bg);counter-increment:a;display:flex;flex-direction:column}
+.autoflow li::before{content:counter(a);font-family:var(--display);font-weight:600;color:var(--teal);font-size:.85rem}
+.autoflow li:not(:last-child)::after{content:"→";position:absolute;right:-12px;top:50%;transform:translateY(-50%);color:var(--teal);font-weight:700;background:#fff;line-height:1}
+.autoflow b{font-family:var(--display);font-size:1.02rem;margin:2px 0 4px}
+.autoflow span{font-size:.88rem;flex:1}
+.autoflow i{font-style:normal;font-size:.76rem;font-weight:700;color:var(--teal);margin-top:10px}
+.auto-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:22px;border-top:1px solid var(--line);padding-top:18px}
+.auto-stats b{display:block;font-family:var(--display);font-size:1.7rem;color:var(--teal);line-height:1.1}
+.auto-stats span{font-size:.88rem;color:var(--muted)}
+@media (max-width:860px){.autoflow{grid-template-columns:1fr}.autoflow li:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-14px;transform:translateX(-50%)}.auto-stats{grid-template-columns:1fr 1fr}}
+/* email slideshow */
+.mailshow{margin-bottom:28px}
+.mtabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.mtabs button,.btabs button{font:inherit;font-size:.9rem;padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.mtabs button[aria-selected="true"],.btabs button[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.mtabs button.slot{border-style:dashed;color:var(--muted)}
+.mslide{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:32px;align-items:start}
+.mframe{display:block;height:560px;overflow:hidden;border-radius:12px;border:1px solid var(--line);background:#F5F5F5;position:relative}
+.mframe img{display:block;width:100%;height:auto;transition:transform 0s}
+.mframe:hover img{transform:translateY(calc(-100% + 560px));transition:transform 12s linear}
+.mframe.flat{height:auto}
+.mframe.flat:hover img{transform:none}
+.mframe.empty{display:flex;align-items:center;justify-content:center;color:var(--muted);border-style:dashed;background:#fff;height:360px}
+.mtext h4{font-family:var(--display);font-size:1.4rem;margin:0 0 8px;line-height:1.2}
+.mtext ul{padding-left:20px;margin:10px 0}
+.hint{color:var(--muted);font-size:.85rem}
+.minis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.minis img{width:100%;height:auto;border-radius:8px;display:block}
+@media (max-width:760px){.mslide{grid-template-columns:1fr}.mframe{height:420px}.mframe:hover img{transform:translateY(calc(-100% + 420px))}}
+@media (prefers-reduced-motion:reduce){.mframe:hover img{transform:none}}
+.countdown{border-top:1px solid var(--line);padding-top:26px}
+/* social */
+.growth2{display:grid;grid-template-columns:1fr 1.2fr;gap:32px;align-items:center;border:1px solid var(--line);border-radius:18px;padding:26px;background:#fff;margin-bottom:28px}
+.growth2 h3{font-size:1.5rem;margin-bottom:6px;color:var(--teal)}
+.growth2 p.muted{margin:0}
+.gnums{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gnums b{display:block;font-family:var(--display);font-size:1.6rem;line-height:1.1}
+.gnums div:nth-child(1) b{color:var(--indigo)} .gnums div:nth-child(2) b{color:var(--rose)} .gnums div:nth-child(3) b{color:var(--plum)} .gnums div:nth-child(4) b{color:var(--teal)}
+.gnums span{font-size:.85rem;color:var(--muted)}
+.carousels{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-bottom:28px}
+.cbox{margin:0}
+.cbox .carousel{max-width:none}
+.cbox figcaption{margin-top:10px;font-size:.93rem;color:var(--muted)}
+.cbox figcaption b{display:block;color:var(--ink);font-family:var(--display);font-size:1.05rem}
+.singles{border-top:1px solid var(--line);padding-top:26px;margin-bottom:28px}
+.adslot{display:grid;grid-template-columns:minmax(0,320px) 1fr;gap:28px;align-items:center;border:1px dashed var(--line);border-radius:16px;padding:20px}
+.adph{aspect-ratio:1;border-radius:10px;background:#F4F3F6;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--muted);font-size:.9rem;padding:16px}
+.adslot h3{font-size:1.25rem;margin-bottom:6px}
+@media (max-width:760px){.growth2,.carousels,.adslot{grid-template-columns:1fr}.gnums{grid-template-columns:1fr 1fr}}
+/* browser showcase */
+.btabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.bwin{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -45px rgba(20,18,24,.4)}
+.bbar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line);background:#F7F6F9}
+.bbar i{width:10px;height:10px;border-radius:50%;background:#DDD8E4}
+.burl{margin-left:10px;font-size:.82rem;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:99px;padding:3px 12px}
+.bview{max-height:560px;overflow-y:auto}
+.bview img{display:block;width:100%;height:auto}
+.bcopy{display:grid;grid-template-columns:1.3fr 1fr;gap:32px;margin-top:22px}
+.bcopy h3{font-size:1.4rem;margin-bottom:6px}
+.bcopy p{margin:0}
+.print{border-top:1px solid var(--line);margin-top:34px;padding-top:26px}
+.posts.six{grid-template-columns:repeat(6,1fr)}
+.posts.six img{aspect-ratio:1000/1294;object-fit:cover}
+@media (max-width:860px){.bcopy{grid-template-columns:1fr}.posts.six{grid-template-columns:repeat(3,1fr)}}
 /* toolkit */
-.tk h3{font-family:var(--sans);font-size:15px;font-weight:600;margin-bottom:8px}
-.tk ul{list-style:none;margin:0;padding:0;font-size:15px;color:var(--mute)}
-.tk li{padding:3px 0}
+.kit{display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
+.kit h3{font-size:1.05rem;margin-bottom:8px;font-weight:600}
+.kit div:nth-child(1) h3{color:var(--plum)} .kit div:nth-child(2) h3{color:var(--teal)} .kit div:nth-child(3) h3{color:var(--rose)} .kit div:nth-child(4) h3{color:var(--indigo)} .kit div:nth-child(5) h3{color:var(--gold)}
+.kit ul{margin:0;padding-left:18px;font-size:.96rem}
+.kit li{margin-bottom:4px}
+.aiuse{margin-top:30px;border-top:1px solid var(--line);padding-top:22px}
+.aiuse p{max-width:70ch;margin:0}
+#toolkit h2{color:var(--plum)} #funnel h2{color:var(--rose)} #email h2{color:var(--teal)} #social h2{color:var(--indigo)} #design h2{color:var(--gold)}
+@media (max-width:960px){.kit{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:560px){.kit{grid-template-columns:1fr 1fr}}
 
-/* about + contact */
-.about{display:grid;grid-template-columns:280px minmax(0,1fr);gap:48px;align-items:center}
-.about img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
-.about p{margin-top:14px;max-width:62ch}
-@media(max-width:760px){.about{grid-template-columns:minmax(0,1fr)}.about img{max-width:260px}}
-.contact{background:var(--acc);color:#fff;border-top:0}
-.contact h2{max-width:22ch}
-.contact p{opacity:.85;margin:14px 0 26px}
-.contact .btn{border-color:#fff;color:#fff}.contact .btn.pri{background:#fff;color:var(--acc)}
-footer{padding:22px 0;font-size:14px;color:var(--mute)}
-@media(max-width:620px){section{padding:60px 0}.sub-h{margin-top:40px}}
 
-/* case study dialogs */
-.card .more{font-size:14px;font-weight:600;color:var(--acc);margin-top:6px}
-dialog.cs{color-scheme:light;background:#fff;width:min(920px,calc(100% - 32px));max-width:920px;max-height:calc(100vh - 48px);max-height:calc(100dvh - 48px);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;margin:auto;inset:0;padding:0;border:0;border-radius:18px;box-shadow:0 40px 80px -30px rgba(0,0,0,.5);color:var(--ink)}
-dialog.cs::backdrop{background:rgba(17,16,20,.6);backdrop-filter:blur(3px)}
-.cs-top{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 28px;background:#fff;border-bottom:1px solid var(--line)}
-.cs-top span{font-size:13px;font-weight:600;color:var(--gold)}
-.cs-x{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:22px;line-height:1;cursor:pointer;color:var(--ink)}
-.cs-body{padding:28px 28px 36px;background:#fff;color:var(--ink)}
-.cs-body h2{font-size:clamp(26px,3.2vw,34px)}
-.cs-sum{font-size:17px;color:var(--mute);margin:12px 0 22px;max-width:62ch}
-.cs-hero{width:100%;aspect-ratio:16/8;object-fit:cover;border-radius:12px}
-.cs-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:12px;margin:22px 0 8px}
-.cs-facts div{padding:14px 16px;border-left:1px solid var(--line)}.cs-facts div:first-child{border-left:0}
-.cs-facts b{display:block;font-size:12px;color:var(--mute);font-weight:500}
-.cs-facts span{font-size:14px;font-weight:600}
-.cs-body h3{font-family:var(--sans);font-size:16px;font-weight:600;margin:28px 0 8px}
-.cs-body p,.cs-body li{font-size:15.5px}
-.cs-body ul{margin:0;padding-left:18px}.cs-body li{margin:6px 0}
-.cs-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-.cs-kpis div{background:var(--soft);border-radius:12px;padding:14px 16px}
-.cs-kpis b{display:block;font-family:var(--serif);font-size:26px;font-weight:600;color:var(--acc)}
-.cs-kpis span{font-size:13px;color:var(--mute)}
-.cs-gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}
-.cs-gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
-.cs-tl{list-style:none;padding:0!important;border-left:2px solid var(--line);margin-left:6px!important}
-.cs-tl li{padding-left:18px;position:relative}
-.cs-tl li::before{content:"";position:absolute;left:-7px;top:8px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid var(--acc)}
-.cs-tl b{display:inline-block;min-width:100px}
-@media(max-width:700px){.cs-tl b{display:block;min-width:0}}
-.cs-tags{display:flex;flex-wrap:wrap;gap:8px}.cs-tags span{font-size:13px;background:var(--soft);padding:5px 12px;border-radius:99px}
-.cs-learn{margin-top:28px;padding:16px 18px;border-left:3px solid var(--acc);background:var(--soft);border-radius:0 10px 10px 0}
-@media(max-width:700px){dialog.cs{width:100%;max-width:100%;max-height:100vh;max-height:100dvh;height:100vh;height:100dvh;border-radius:0;margin:0}.cs-facts,.cs-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.cs-facts div:nth-child(3){border-left:0}.cs-facts div:nth-child(n+3){border-top:1px solid var(--line)}.cs-gal{grid-template-columns:repeat(2,minmax(0,1fr))}.cs-gal img:nth-child(3){display:none}.cs-body,.cs-top{padding-left:20px;padding-right:20px}}
+/* v3 additions */
+.carousels.three{grid-template-columns:repeat(3,1fr)}
+.runs-mega{display:grid;grid-template-columns:auto 1fr;gap:20px;padding:24px;border:1px solid var(--line);border-left:4px solid var(--plum);border-radius:16px;margin-bottom:18px;background:#fff}
+.runs-mega .rin h5{font-size:1.35rem;margin:2px 0 6px;font-family:'Bricolage Grotesque',sans-serif}
+.rwhere{color:var(--muted);margin:0 0 10px;font-size:.95rem}
+.rfacts{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:14px 0;font-size:.95rem}
+.rfacts dt{font-weight:700;color:var(--plum)}.rfacts dd{margin:0}
+.rstats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
+.rstats div{border-top:2px solid var(--rose);padding-top:8px}
+.rstats b{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:1.6rem;color:var(--rose)}
+.rstats span{font-size:.85rem;color:var(--muted)}
+.rmedia{grid-column:1/-1;display:grid;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:150px;gap:10px;margin-top:6px}
+.rmedia .rvid{grid-row:span 2;margin:0;border-radius:12px;overflow:hidden;background:#000}
+.rmedia .rvid video{width:100%;height:100%;object-fit:cover;display:block}
+.rmedia a{display:block;border-radius:12px;overflow:hidden}
+.rmedia img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.rmedia a:hover img{transform:scale(1.04)}
+.rmedia>a:first-child{grid-row:span 2}
+.run .who{color:var(--muted);font-size:.9rem;margin-top:6px}
+.history{list-style:none;padding:0;margin:0 0 28px;display:grid;grid-template-columns:repeat(6,1fr);gap:0;border-top:2px solid var(--teal)}
+.history li{padding:12px 14px 0 0;position:relative}
+.history li::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--teal)}
+.history b{display:block;color:var(--teal);font-size:.95rem}.history span{font-size:.88rem;color:var(--muted)}
+.evphotos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.evphotos a{display:block;border-radius:10px;overflow:hidden;aspect-ratio:1}
+.evphotos img{width:100%;height:100%;object-fit:cover;display:block}
+.suite{margin-top:26px;padding:22px;border:1px solid var(--line);border-radius:16px}
+.suite h3{font-size:1.2rem;margin-bottom:12px}
+.suite-cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.suite-cols b{color:var(--indigo)}.suite-cols ul{margin:8px 0 0;padding-left:18px}
+.promos{margin:10px 0 34px}
+.promos h3{font-size:1.3rem;margin-bottom:6px}.promos>p{color:var(--muted);margin:0 0 18px}
+.pgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.pgrid figure{margin:0}
+.pv{aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#000}
+.pv video{width:100%;height:100%;object-fit:cover;display:block}
+.pgrid figcaption{font-size:.88rem;color:var(--muted);margin-top:8px}.pgrid figcaption b{display:block;color:var(--ink)}
+.adres{display:grid;grid-template-columns:1fr 1.3fr;gap:28px;padding:26px;border:1px solid var(--line);border-left:4px solid var(--indigo);border-radius:16px;margin-top:30px}
+.adres h3{font-size:1.3rem;margin:4px 0 8px}
+.adnums{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.adnums b{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:1.5rem;color:var(--indigo)}
+.adnums span{font-size:.85rem;color:var(--muted)}
+.edu{list-style:none;padding:0;margin:0 0 24px}
+.edu li{padding:10px 0;border-bottom:1px solid var(--line)}
+.edu b{display:block}.edu span{color:var(--muted);font-size:.92rem}
+@media (max-width:900px){.carousels.three{grid-template-columns:1fr 1fr}.pgrid{grid-template-columns:repeat(3,1fr)}.history{grid-template-columns:1fr 1fr;row-gap:18px}.rstats{grid-template-columns:1fr 1fr}.adres{grid-template-columns:1fr}}
+@media (max-width:600px){.pgrid{grid-template-columns:1fr 1fr}.pgrid figure:last-child:nth-child(odd){grid-column:1/-1;width:calc(50% - 7px);justify-self:center}.carousels.three,.suite-cols{grid-template-columns:1fr}.runs-mega{grid-template-columns:1fr}.rmedia{grid-template-columns:1fr 1fr;grid-auto-rows:120px}.rmedia .rvid{grid-column:1/-1;grid-row:auto;height:220px}.adnums{grid-template-columns:1fr 1fr}.rfacts{grid-template-columns:1fr}}
+.case.wide{grid-column:1/-1;display:grid;grid-template-columns:1.1fr 1fr}
+.case.wide .banner{border-bottom:0;border-radius:0}.case.wide .banner img{height:100%;aspect-ratio:auto}
+.evphotos.two{grid-template-columns:1fr 1fr}
+.case.wide .in{padding:26px 28px!important}
+@media (max-width:760px){.case.wide{grid-template-columns:1fr}.case.wide .banner img{aspect-ratio:4/3}}
+.evstats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:0 0 30px}.evstats div{border-top:2px solid var(--teal);padding-top:8px}.evstats b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:1.5rem;color:var(--teal)}.evstats span{font-size:.86rem;color:var(--muted)}@media (max-width:760px){.evstats{grid-template-columns:1fr 1fr}}
+.evmedia{display:grid;grid-template-columns:1fr 1.3fr;gap:10px;margin:12px 0}
+.evmedia .pv{aspect-ratio:9/16}
+.evphotos.stack{grid-template-columns:1fr;grid-template-rows:repeat(3,1fr);margin:0}.evphotos.stack a{aspect-ratio:auto;position:relative;min-height:0}.evphotos.stack img{position:absolute;inset:0}
+.adnums{align-content:start}
+.adres.ev{border-left-color:var(--teal);margin-top:18px}.adres.ev .adnums b{color:var(--teal)}
+.adtbl{width:100%;border-collapse:collapse;font-size:.88rem;margin-top:10px}
+.adtbl th,.adtbl td{text-align:left;padding:6px 6px;border-bottom:1px solid var(--line)}
+.adtbl th{color:var(--muted);font-weight:600;font-size:.78rem}
+@media (max-width:900px){.history{grid-template-columns:repeat(3,1fr)!important}}
+@media (max-width:600px){.adtbl{font-size:.78rem}.adtbl th,.adtbl td{padding:5px 3px}}
+.facts .live a{font-weight:700;color:var(--plum);margin-right:14px}
+.vimeo{margin:40px 0 34px}.vimeo h3{font-size:1.3rem;margin-bottom:6px}.vimeo>p{color:var(--muted);margin:0 0 18px}
+.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.vgrid figure{margin:0}
+.vm{aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#111}.vm iframe{width:100%;height:100%;border:0;display:block}
+.vgrid figcaption{font-size:.88rem;color:var(--muted);margin-top:8px}.vgrid figcaption b{display:block;color:var(--ink)}
+@media (max-width:640px){.vgrid{grid-template-columns:1fr}}
+.wvid{margin:0 0 16px;max-width:820px}.wbox{aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000}.wbox video{width:100%;height:100%;object-fit:cover;display:block}
+.wvid figcaption{font-size:.9rem;color:var(--muted);margin-top:8px}.wvid figcaption b{display:block;color:var(--ink)}.wvid figcaption a{color:var(--plum);font-weight:600}
+.case .ttw{display:block;width:150px;height:auto;margin:0 0 10px;border-radius:8px}
+.cvid{margin:12px 0}.cvid figcaption{font-size:.85rem;color:var(--muted);margin-top:6px}
+.evphotos.tall a{aspect-ratio:9/14}
+.evphotos.stack.two{grid-template-rows:repeat(2,1fr)}.vcap{font-size:.85rem;color:var(--muted);margin:-4px 0 10px}
+.quick{border:1px solid var(--line);border-left:4px solid var(--rose);border-radius:16px;padding:20px 24px;background:#fff}
+.quick ol{margin:6px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:q}
+.quick li{counter-increment:q;font-size:.95rem;color:var(--muted);line-height:1.5}
+.quick li::before{content:counter(q);display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--plum);color:#fff;font-weight:700;font-size:.85rem;margin-bottom:8px}
+.quick li b{display:block;color:var(--ink);font-size:1.02rem;margin-bottom:2px}
+@media (max-width:760px){.quick ol{grid-template-columns:1fr;gap:14px}}
+
+/* coordinator edition: one accent colour, quieter surfaces */
+.tracker{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px 24px 22px;box-shadow:0 30px 60px -45px rgba(20,18,24,.35)}
+.tracker .tt{font-family:var(--display);font-weight:600;font-size:1.2rem;margin:0 0 2px;color:var(--ink)}
+.tracker .tm{color:var(--muted);font-size:.9rem;margin:0 0 16px}
+.tracker ul{list-style:none;margin:0 0 18px;padding:0}
+.tracker li{display:grid;grid-template-columns:22px 1fr auto;gap:10px;align-items:center;padding:9px 0;border-top:1px solid var(--line);font-size:.97rem}
+.tracker li i{width:18px;height:18px;border-radius:50%;border:2px solid var(--line);position:relative;transition:background .3s,border-color .3s}
+.tracker li.ok i{background:var(--plum);border-color:var(--plum)}
+.tracker li.ok i::after{content:"";position:absolute;left:5px;top:2px;width:4px;height:8px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.tracker li em{font-style:normal;color:var(--muted);font-size:.85rem}
+.tracker .tf{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px;font-size:.9rem;color:var(--muted)}
+.tracker .tf b{font-family:var(--display);color:var(--ink);font-size:1.2rem}
+.tracker .tbar{height:6px;border-radius:99px;background:var(--plum-soft);overflow:hidden}
+.tracker .tbar i{display:block;height:100%;width:0;background:var(--plum);transition:width .35s ease}
+section h2,#social h2,#email h2,#design h2,#events h2,#funnel h2,#toolkit h2,#about h2,#path h2,#contact h2{color:var(--ink)!important}
+.stat b,.stat:nth-child(n) b{color:var(--plum)!important}
+.caps a b,.caps a:nth-child(n) b{color:var(--plum)!important}
+.kit div h3,.kit div:nth-child(n) h3{color:var(--plum)!important}
+.path li,.path li:nth-child(n){border-color:var(--plum)!important}
+.path li b,.path li:nth-child(n) b{color:var(--plum)!important}
+.certs h3{color:var(--ink)!important}
+.case h3,.case:nth-child(n) h3{color:var(--ink)}
+.quick{border-left-color:var(--plum)!important}.quick .rtag,.rtag{color:var(--plum)!important}
+
+/* Brand guidelines from the live site: white page, ink #111014, deep plum accent #3B1F5E,
+   gold labels #8C6B3B, Fraunces for headings, Inter for text, 14px radius, black pill buttons. */
+:root{--bg:#fff;--surface:#fff;--ink:#111014;--muted:#5C5A63;--line:#E7E5EA;
+  --plum:#3B1F5E;--plum-soft:#F6F4F9;--teal:#3B1F5E;--rose:#3B1F5E;--indigo:#3B1F5E;--gold:#8C6B3B;--amber:#8C6B3B;--amber-ink:#8C6B3B;
+  --display:"Fraunces",Georgia,"Times New Roman",serif;--body:"Inter","Segoe UI",Helvetica,Arial,sans-serif}
+body{background:#fff!important;color:var(--ink);font:400 16px/1.65 var(--body)!important;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--display)!important;font-weight:600!important;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,38px)!important}
+.hero h1{font-size:clamp(40px,5.4vw,64px)!important;line-height:1.03!important}
+.hero h1 .role{color:var(--plum)!important;font-style:italic}
+.lede,.hero .sub{color:var(--muted)!important}
+nav{background:rgba(255,255,255,.92)!important}
+nav .mark{font-family:var(--display)!important;font-weight:600!important;color:var(--ink)!important;font-size:19px!important}
+nav ul a{font-size:15px}
+.btn{border-radius:99px!important;border:1.5px solid var(--ink)!important;font-weight:600!important;font-size:15px;color:var(--ink)!important;background:transparent!important}
+.btn.primary{background:var(--ink)!important;color:#fff!important}
+.rtag,.quick .rtag{color:var(--gold)!important;text-transform:none!important;letter-spacing:0!important;font-size:13px!important;font-weight:600!important}
+.feat{background:var(--soft,#F6F4F9)!important;color:var(--plum)!important;text-transform:none!important;letter-spacing:0!important;font-family:var(--body)!important;font-weight:600}
+.quick{border-left:1px solid var(--line)!important;border-radius:14px!important;background:#fff}
+.quick ol li b,.stat b{font-family:var(--display)}
+.stat b,.stat:nth-child(n) b{color:var(--ink)!important;font-weight:600!important}
+.stats{border:1px solid var(--line)!important;border-radius:14px!important}
+.caps a{border-radius:14px!important;border-color:var(--line)!important}
+.caps a b,.caps a:nth-child(n) b{color:var(--ink)!important;font-family:var(--display)}
+.kit div h3,.kit div:nth-child(n) h3{color:var(--gold)!important;font-family:var(--body)!important;font-size:14px!important}
+.path li,.path li:nth-child(n){border-color:var(--line)!important}
+.path li b,.path li:nth-child(n) b{color:var(--gold)!important;font-family:var(--display)}
+.tracker{border-radius:14px}
+.tracker .tt{font-family:var(--display)!important}
+.tracker li.ok i{background:var(--plum)!important;border-color:var(--plum)!important}
+.tracker .tbar i{background:var(--plum)!important}
+.case,.card,.ad,.emailshot .frame{border-radius:14px}
+.chips span{background:var(--plum-soft)!important;color:var(--ink)!important}
+a{color:var(--plum)}
+.trust span{font-family:var(--display);font-weight:600;color:#77757D!important}
 </style>
 </head>
 <body>
-
-<nav aria-label="Main"><div class="wrap">
-  <a class="mark" href="#top">Sashya Paudel</a>
-  <ul>
-    <li><a href="#work">Case studies</a></li>
-    <li><a href="#events">Events</a></li>
-    <li><a href="#campaigns">Campaigns</a></li>
-    <li><a href="#more">More work</a></li>
-    <li><a href="#about">About</a></li>
-    <li><a class="cv" href="Sashya_Paudel_CV_Event_Marketing.pdf" download>CV</a></li>
-  </ul>
-</div></nav>
-
-<header class="hero" id="top"><div class="wrap">
-  <div>
-    <span class="avail"><i aria-hidden="true"></i>Open to full-time roles in Toronto · available now</span>
-    <h1>Marketing Professional, <em>Events &amp; Partnerships</em></h1>
-    <p class="sub"><b>Sashya Paudel</b>, event and digital marketing, Toronto. 15+ events since 2024 for tech, finance and executive audiences, from a 110-ticket flagship at TELUS Harbour to a 130-guest Toronto Tech Week mixer.</p>
-    <p class="roles">Looking for: <span>Event Marketing</span><span>Field Marketing</span><span>Partnerships &amp; Community</span></p>
-    <div class="btns">
-      <a class="btn pri" href="Sashya_Paudel_CV_Event_Marketing.pdf" download>Download CV</a>
-      <a class="btn" href="#work">See case studies</a>
-      <a class="btn" href="https://www.linkedin.com/in/hi-i-amsashya-paudel" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="mark" href="#top">Sashya Paudel</a>
+    <ul>
+      <li><a href="#social">Social</a></li>
+      <li><a href="#email">Email</a></li>
+      <li><a href="#design">Design</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#funnel">Process</a></li>
+      <li><a href="#toolkit">Toolkit</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
   </div>
-  <div class="pics" aria-label="Photos from events I marketed">
-    <figure class="p1"><img src="images/summer-group.jpg" alt="Full room of attendees, speakers and sponsors at the CQTA Summer Mega Event, TELUS Harbour" width="1600" height="1067" fetchpriority="high"><img class="badge m-only" src="images/ttw2026-partner-badge.png" alt="" aria-hidden="true" width="669" height="318"><figcaption>CQTA Summer Mega Event · TELUS Harbour</figcaption></figure>
-    <figure class="p2"><img src="images/lejeune-group.jpg" alt="Guests at the Lejeune Institute launch networking event" width="1000" height="750"><figcaption>Lejeune Institute launch</figcaption></figure>
-    <figure class="p3"><img src="images/jul24-group.jpg" alt="Guests at one of my Toronto networking mixers" width="1024" height="768"><img class="badge" src="images/ttw2026-partner-badge.png" alt="Official event partner, Toronto Tech Week 2026" width="669" height="318"><figcaption>My networking series</figcaption></figure>
-  </div>
-</div></header>
+</nav>
 
-<section class="proof" aria-label="Results"><div class="wrap">
-  <div class="stats">
-    <div class="stat"><b>15+</b><span>events marketed and run since July 2024</span></div>
-    <div class="stat"><b>130+</b><span>guests at my Toronto Tech Week partner mixer</span></div>
-    <div class="stat"><b>CA$0.73</b><span>average cost per click on ticketing ads</span></div>
-    <div class="stat"><b>5&times;</b><span>LinkedIn growth for CQTA in a year, no paid posts</span></div>
-  </div>
-  <div class="logos">
-    <p>Events I've marketed featured speakers, judges and sponsors from</p>
-    <ul id="logos"></ul>
-  </div>
-</div></section>
-
-<section id="work"><div class="wrap">
-  <div class="sh"><span class="lbl">Case studies</span><h2>Three events, three different problems</h2></div>
-  <div class="grid3">
-    <a class="card lift" href="#case-summer" data-open="case-summer"><img src="images/summer-hackathon.jpg" alt="Hackathon teams at the CQTA Summer Mega Event" loading="lazy" width="1000" height="663">
-      <div class="in"><span class="k">Flagship conference · June 2026</span><h3>A hackathon and a full-day conference on the same day</h3>
-      <p><b>Problem:</b> CQTA's biggest event of the year, with a hackathon, keynotes, a panel and five sponsors at TELUS Harbour.</p>
-      <p><b>What I did:</b> 50+ campaign posts, a CA$10-a-day LinkedIn ad campaign, Eventbrite ticketing and the sponsor and attendee emails.</p>
-      <p class="res"><b>110 tickets sold</b> · CA$1.72 per click vs CA$5–12 average</p><span class="more">Read the case study →</span></div></a>
-    <a class="card lift" href="#case-exec" data-open="case-exec"><img src="images/cqta-panel.webp" alt="Executive panel at the CQTA AI adoption event" loading="lazy" width="1600" height="1066">
-      <div class="in"><span class="k">Executive panel · October 2026</span><h3>A senior room for "The Real AI Adoption Curve"</h3>
-      <p><b>Problem:</b> Fill a niche room of decision-makers, not a big general audience.</p>
-      <p><b>What I did:</b> A six-email Brevo countdown built on speaker spotlights from TD, BMO, Accenture, Thomson Reuters and the City of Brampton's CIO.</p>
-      <p class="res"><b>50–60 senior leaders and CEOs</b> in the room</p><span class="more">Read the case study →</span></div></a>
-    <a class="card lift" href="#case-series" data-open="case-series"><img src="images/bigbiz-lavelle-group.jpg" alt="Guests at a Big Business Networking Mixer" loading="lazy" width="1600" height="840">
-      <div class="in"><span class="k">Event series · 2024–2026</span><h3>From a first rooftop mixer to a Toronto Tech Week partner</h3>
-      <p><b>Problem:</b> Build a Toronto networking community from zero on CA$10-a-day ad budgets.</p>
-      <p><b>What I did:</b> Branding, promo videos, ticketing ads, venue bookings and hosting for every event.</p>
-      <p class="res"><b>80+ guests per mixer, 130+ at Toronto Tech Week</b></p><span class="more">Read the case study →</span></div></a>
-  </div>
-</div></section>
-
-<section id="events"><div class="wrap">
-  <div class="sh"><span class="lbl">Events</span><h2>Industry conferences and networking events in Toronto</h2><p>My main client is the Canadian Quality &amp; Testing Association. I also market and run my own networking series.</p></div>
-
-  <div class="feature">
-    <img src="images/summer-booth-perforce.jpg" alt="Perforce sponsor booth at the CQTA Summer Mega Event" loading="lazy" width="1000" height="704">
+<header class="hero" id="top">
+  <div class="wrap">
     <div>
-      <h3>Event Marketing Lead, CQTA</h3>
-      <p class="meta">Contract · October 2024 to present · Quality engineering and testing leaders</p>
+      <span class="avail"><i aria-hidden="true"></i>Open to full-time roles in Toronto</span>
+      <h1>Sashya Paudel, <span class="role">marketing coordinator.</span></h1>
+      <p class="sub">I keep campaigns moving, from content calendars, social media and email to design, events and reporting. Organized, detail-focused and hands-on, with AI and automation tools that help a small team deliver more.</p>
+      <div class="btns">
+        <a class="btn primary" href="Sashya_Paudel_CV_Event_Marketing.pdf" download>Download CV</a>
+        <a class="btn ghost" href="#social">See my work</a>
+      </div>
+    </div>
+    <div class="tracker" id="tracker" aria-label="Example campaign checklist for one event launch week">
+      <div class="th"><p class="tt">Campaign week</p><p class="tm">CQTA event launch · LinkedIn, email, event page</p></div>
       <ul>
-        <li>Marketing for every quarterly event: event pages, ticketing, social, email and outreach.</li>
-        <li>Manage the marketing budget, vendors and sponsor booths, and report ROI to the client.</li>
-        <li>Built the attendee CRM in HubSpot, segmented by attendees, prospects, speakers and sponsors.</li>
-        <li>A repeatable playbook, so each event launches from a tested structure.</li>
+        <li><i></i><span>Content calendar set</span><em>Mon</em></li>
+        <li><i></i><span>Posts designed and approved</span><em>Tue</em></li>
+        <li><i></i><span>Email sequence scheduled</span><em>Wed</em></li>
+        <li><i></i><span>Event page and tickets live</span><em>Thu</em></li>
+        <li><i></i><span>Results report sent</span><em>Fri</em></li>
       </ul>
-      <p class="result"><b>Result:</b> 110 tickets sold for the flagship, a room of 50–60 senior leaders in October, and LinkedIn followers up from 300 to 1,596 in a year with no paid posts.</p>
+      <div class="tf"><span>On schedule</span><b><span id="done">0</span> / 5</b></div>
+      <div class="tbar"><i id="tfill"></i></div>
     </div>
   </div>
+</header>
 
-  <h3 class="sub-h">Every CQTA event I've marketed</h3>
-  <div class="scroll"><table class="tbl stack">
-    <thead><tr><th>Date</th><th>Event</th><th>Venue</th><th>Highlights</th></tr></thead>
-    <tbody>
-      <tr><td class="d">Oct 1, 2026</td><td>The Real AI Adoption Curve</td><td>C Banquets, Mississauga</td><td>Speakers from TD, BMO, Accenture and Thomson Reuters; the City of Brampton's CIO</td></tr>
-      <tr><td class="d">Jun 29, 2026</td><td>Summer Mega Event: AI in TestOps and DevOps</td><td>TELUS Harbour, Toronto</td><td>Hackathon, keynotes and panel; 5 sponsors; 110 tickets</td></tr>
-      <tr><td class="d">Mar 12, 2026</td><td>Governance Model for Scaled QA Automation</td><td>C Banquets, Mississauga</td><td>Sponsors Invest Mississauga and Parasoft</td></tr>
-      <tr><td class="d">Nov 12, 2025</td><td>Next-Gen Assurance: Agentic Intelligence in QE</td><td>OneEleven, Toronto</td><td>Panel and networking</td></tr>
-      <tr><td class="d">Jun 4, 2025</td><td>Revolutionizing Software Quality</td><td>OneEleven, Toronto</td><td>Panel and networking</td></tr>
-    </tbody>
-  </table></div>
-
-  <h3 class="sub-h" id="series">My Toronto networking series</h3>
-  <div class="grid4">
-    <div class="card"><img src="images/bb1-lavelle.jpg" alt="Big Business Networking Mixer at Lavelle" loading="lazy" width="768" height="1024">
-      <div class="in"><span class="k">Nov 2024 – Feb 2026</span><h3>Big Business Mixer series</h3><p>Four events at Lavelle and King St W. 80+ guests each; the first sold out.</p></div></div>
-    <div class="card"><div class="ttw"><img src="images/ttw2026-partner-badge.png" alt="Official event partner, Toronto Tech Week 2026" loading="lazy" width="669" height="318"></div>
-      <div class="in"><span class="k">May 28, 2026 · Toronto Tech Week</span><h3>AI, Tech &amp; Startups × AI in Real Estate</h3><p>Official Toronto Tech Week partner event with 130+ guests at Soluna.</p></div></div>
-    <div class="card"><img src="images/oct8-guests.jpg" alt="Guests at the AI in Real Estate, Construction and Trade mixer" loading="lazy" width="900" height="1600">
-      <div class="in"><span class="k">Oct 8, 2026</span><h3>AI in Real Estate, Construction &amp; Trade</h3><p>90+ founders, tech leaders and investors. Two promo videos and a highlight reel.</p></div></div>
-    <div class="card"><img src="images/lejeune-group.jpg" alt="Guests at the Lejeune Institute launch" loading="lazy" width="1000" height="750">
-      <div class="in"><span class="k">Mar 27, 2025</span><h3>Lejeune Institute launch</h3><p>Black Founders and Entrepreneurs networking launch. Marketing and promo video.</p></div></div>
-  </div>
-  <p class="muted" style="margin-top:16px;font-size:15px">On every event I ran promotion, ticketing, venue bookings and hosting. It started with a rooftop mixer in July 2024.</p>
-
-  <h3 class="sub-h">Event reels I made</h3>
-  <div class="reels">
-    <figure><video controls preload="none" playsinline poster="images/cqta-highlights-poster.jpg" src="videos/cqta-highlights.mp4"></video><figcaption>CQTA event highlights</figcaption></figure>
-    <figure><video controls preload="none" playsinline poster="images/promo-soluna-may28-poster.jpg" src="videos/promo-soluna-may28.mp4"></video><figcaption>Toronto Tech Week mixer promo</figcaption></figure>
-    <figure><video controls preload="none" playsinline poster="images/ai-real-estate-highlights-poster.jpg" src="videos/ai-real-estate-highlights.mp4"></video><figcaption>AI in Real Estate highlight reel</figcaption></figure>
-    <figure><video controls preload="none" playsinline poster="images/cqta-speaker-interview-poster.jpg" src="videos/cqta-speaker-interview.mp4"></video><figcaption>CQTA speaker interview</figcaption></figure>
-    <figure><video controls preload="none" playsinline poster="images/bigbiz-speaker-reel-poster.jpg" src="videos/bigbiz-speaker-reel.mp4"></video><figcaption>Big Business speaker reel</figcaption></figure>
-    <figure><video controls preload="none" playsinline poster="images/promo-networking-mixer-poster.jpg" src="videos/promo-networking-mixer.mp4"></video><figcaption>Networking mixer promo</figcaption></figure>
-  </div>
-</div></section>
-
-<section id="campaigns"><div class="wrap">
-  <div class="sh"><span class="lbl">Campaigns</span><h2>How I fill the room</h2><p>Paid ads, email and organic social, measured against benchmarks.</p></div>
-
-  <div class="grid2">
-    <div class="panel">
-      <h3>LinkedIn ads, Summer Mega Event</h3>
-      <p class="meta">4 weeks in June 2026 at CA$10 a day, targeted at QA and tech leaders</p>
-      <div class="kpis"><div><b>CA$268</b><span>total spend</span></div><div><b>23,374</b><span>impressions</span></div><div><b>0.67%</b><span>CTR vs 0.39–0.65% average</span></div><div><b>CA$1.72</b><span>per click vs CA$5–12</span></div></div>
-    </div>
-    <div class="panel">
-      <h3>Organic LinkedIn, CQTA</h3>
-      <p class="meta">One year, zero paid promotion</p>
-      <div class="kpis"><div><b>1,596</b><span>followers, up from 300</span></div><div><b>147,709</b><span>impressions</span></div><div><b>2,793</b><span>reactions</span></div><div><b>CA$0</b><span>paid spend</span></div></div>
+<section id="quick" style="padding:0 0 28px;border-top:0">
+  <div class="wrap">
+    <div class="quick">
+      <p class="rtag">3 things to know about me</p>
+      <ol>
+        <li><b>I keep campaigns on track.</b> Content calendars, deadlines, approvals and reporting across several clients at once, from a CSE-listed company to an industry association.</li>
+        <li><b>I run the whole digital side.</b> Social campaigns, email automation and paid ads, all measured: 57% to 64% email open rates and ads at CA$0.73 a click.</li>
+        <li><b>I make the assets myself.</b> Design, websites and video, backed by a multimedia design diploma from Humber College. I also plan and market events: 15+ since 2024.</li>
+      </ol>
     </div>
   </div>
+</section>
 
-  <h3 class="sub-h">Ticketing ads for three mixers</h3>
-  <div class="scroll"><table class="tbl">
-    <thead><tr><th>Event</th><th class="n">Spend</th><th class="n">Impressions</th><th class="n">Clicks</th><th class="n">CTR</th><th class="n">Cost per click</th></tr></thead>
-    <tbody>
-      <tr><td>Apr 23 mixer</td><td class="n">CA$90</td><td class="n">10,305</td><td class="n">200</td><td class="n">1.94%</td><td class="n">CA$0.45</td></tr>
-      <tr><td>May 28 mixer</td><td class="n">CA$100</td><td class="n">9,351</td><td class="n">126</td><td class="n">1.35%</td><td class="n">CA$0.80</td></tr>
-      <tr><td>Oct 8 mixer</td><td class="n">CA$130</td><td class="n">11,170</td><td class="n">111</td><td class="n">0.99%</td><td class="n">CA$1.17</td></tr>
-    </tbody>
-    <tfoot><tr><td>Total</td><td class="n">CA$320</td><td class="n">30,826</td><td class="n">437</td><td class="n">1.42%</td><td class="n">CA$0.73</td></tr></tfoot>
-  </table></div>
-
-  <h3 class="sub-h">Event emails I wrote, designed and built</h3>
-  <div class="grid3">
-    <figure class="mail"><div class="frame" tabindex="0"><img src="images/email-cqta-special-guest.webp" alt="CQTA special guest announcement email" loading="lazy" width="659" height="2000"></div><figcaption><b>The CIO of Brampton is coming. Are you?</b>Special-guest email, three days out.</figcaption></figure>
-    <figure class="mail"><div class="frame" tabindex="0"><img src="images/email-cqta-lineup.webp" alt="CQTA full lineup email" loading="lazy" width="659" height="3018"></div><figcaption><b>Every person in the room</b>Full-lineup email, two days out.</figcaption></figure>
-    <figure class="mail"><div class="frame" tabindex="0"><img src="images/qscreen-newsletter.webp" alt="The QAI Signal investor newsletter" loading="lazy" width="1100" height="5365"></div><figcaption><b>The QAI Signal</b>Investor newsletter for QScreen AI (CSE: QAI).</figcaption></figure>
+<section id="impact" style="padding-top:0;border-top:0">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b data-count="15" data-suffix="+">15+</b><span>events marketed and run since July 2024</span></div>
+      <div class="stat"><b>57–64%</b><span>average email open rates</span></div>
+      <div class="stat"><b data-count="1596">1,596</b><span>LinkedIn followers, up from 300 in one year</span></div>
+      <div class="stat"><b data-count="147709">147,709</b><span>organic LinkedIn impressions, zero paid spend</span></div>
+    </div>
+    <p class="trust">Campaigns and events I've marketed featured speakers and sponsors from <span>TD</span><span>BMO</span><span>Accenture</span><span>Thomson Reuters</span><span>Tricentis</span><span>Parasoft</span><span>Perforce</span><span>TTC Global</span><span>City of Brampton</span></p>
+    <div class="caps" aria-label="What I do">
+      <a href="#social"><b>Social media</b><span>Campaigns, carousels, organic growth</span></a>
+      <a href="#email"><b>Email and automation</b><span>Outreach systems, sequences, newsletters</span></a>
+      <a href="#design"><b>Design, web and video</b><span>Websites, graphics, print, video</span></a>
+      <a href="#events"><b>Events</b><span>Planning, Eventbrite and Luma, sponsors and speakers</span></a>
+      <a href="#funnel"><b>Campaign process</b><span>From reach to follow-up, measured at every step</span></a>
+    </div>
   </div>
-  <div class="steps" aria-label="CQTA October email countdown"><span>4 days out: announcement</span><span>3 days: special guest</span><span>2 days: full lineup</span><span>1 day: last chance</span><span>Event morning: reminder</span><span>Event night: thank you</span></div>
+</section>
 
-  <h3 class="sub-h">Social campaign posts</h3>
-  <div class="grid4 posts">
-    <img src="images/cqta-post-special-guest.jpg" alt="CQTA special guest post" loading="lazy" width="900" height="900">
-    <img src="images/summer-post-parasoft.jpg" alt="Summer Mega Event sponsor post for Parasoft" loading="lazy" width="900" height="900">
-    <img src="images/cqta-post-panelist-noel.jpg" alt="CQTA panelist spotlight post" loading="lazy" width="900" height="900">
-    <img src="images/cqta-post-gold-sponsor.jpg" alt="CQTA gold sponsor post" loading="lazy" width="900" height="900">
+<section id="social">
+  <div class="wrap">
+    <h2>Social media and paid campaigns</h2>
+    <p class="lede">Campaigns I've planned, designed and run on LinkedIn, Instagram, Facebook and X, for events, products and investor relations.</p>
+
+    <div class="growth2">
+      <div>
+        <p class="rtag">CQTA · LinkedIn, one year</p>
+        <h3>From 300 to 1,596 followers, all organic</h3>
+        <p class="muted">A small, specific audience of quality engineering leaders, grown more than five times over without a single paid post.</p>
+      </div>
+      <div class="gnums">
+        <div><b>147,709</b><span>impressions</span></div>
+        <div><b>2,793</b><span>reactions</span></div>
+        <div><b>63</b><span>reposts</span></div>
+        <div><b>$0</b><span>paid promotion</span></div>
+      </div>
+    </div>
+
+    <div class="carousels three">
+      <figure class="cbox">
+        <div class="carousel" aria-roledescription="carousel" aria-label="CQTA event campaign">
+          <div class="track2" tabindex="0">
+            <img src="images/cqta-post-event-promo.jpg" alt="Event announcement post for The Real AI Adoption Curve" loading="lazy" width="900" height="900">
+            <img src="images/cqta-post-gold-sponsor.jpg" alt="Meet our Gold Sponsor post announcing Invest Mississauga" loading="lazy" width="900" height="900">
+            <img src="images/cqta-post-special-guest.jpg" alt="Meet our Special Guest post for Medhanie Tekeste, CIO of the City of Brampton" loading="lazy" width="900" height="900">
+            <img src="images/cqta-post-panelist-noel.jpg" alt="Meet our Panelist post, Accenture" loading="lazy" width="900" height="900">
+            <img src="images/cqta-post-panelist-angela.jpg" alt="Meet our Panelist post, Thomson Reuters" loading="lazy" width="900" height="900">
+            <img src="images/cqta-post-panelist-karthikeyan.jpg" alt="Meet our Panelist post, BMO" loading="lazy" width="900" height="900">
+            <img src="images/cqta-post-panelist-nisse.jpg" alt="Meet our Panelist post, TTC Global" loading="lazy" width="900" height="900">
+            <img src="images/cqta-post-after-hours-sponsor.jpg" alt="Meet our After Hour Sponsor post thanking Tricentis" loading="lazy" width="900" height="900">
+          </div>
+          <div class="cnav"><button type="button" data-d="-1" aria-label="Previous post">&larr;</button><span class="count">1 / 8</span><button type="button" data-d="1" aria-label="Next post">&rarr;</button></div>
+        </div>
+        <figcaption><b>CQTA event campaign</b>One announcement, then a steady run of sponsor, special guest and panelist spotlights to keep the event in people's feeds until the doors opened.</figcaption>
+      </figure>
+      <figure class="cbox">
+        <div class="carousel" aria-roledescription="carousel" aria-label="MobileWellbeing carousel">
+          <div class="track2" tabindex="0">
+            <img src="images/qscreen-mw-1.webp" alt="Slide 1: Care that doesn't stop at the clinic door" loading="lazy" width="900" height="900">
+            <img src="images/qscreen-mw-2.webp" alt="Slide 2: A lot can change between appointments" loading="lazy" width="900" height="900">
+            <img src="images/qscreen-mw-3.webp" alt="Slide 3: Patients wear a simple device that tracks vital signs" loading="lazy" width="900" height="900">
+            <img src="images/qscreen-mw-4.webp" alt="Slide 4: The AI watches the data for unusual patterns" loading="lazy" width="900" height="900">
+            <img src="images/qscreen-mw-5.webp" alt="Slide 5: If something looks off, the care team gets an alert" loading="lazy" width="900" height="900">
+            <img src="images/qscreen-mw-6.webp" alt="Slide 6: Built for hospitals, research programs and patients" loading="lazy" width="900" height="900">
+          </div>
+          <div class="cnav"><button type="button" data-d="-1" aria-label="Previous slide">&larr;</button><span class="count">1 / 6</span><button type="button" data-d="1" aria-label="Next slide">&rarr;</button></div>
+        </div>
+        <figcaption><b>QScreen AI product carousel</b>Six slides that explain remote health monitoring step by step, so a non-technical audience follows it in one swipe.</figcaption>
+      </figure>
+      <figure class="cbox">
+        <div class="carousel" aria-roledescription="carousel" aria-label="CQTA Summer Mega campaign">
+          <div class="track2" tabindex="0">
+            <img src="images/summer-post-70.jpg" alt="Meet our Guest of Honour post for Hesham Fahmy, TELUS" loading="lazy" width="900" height="900">
+            <img src="images/summer-post-87.jpg" alt="Early birds sold out, general admission going fast post" loading="lazy" width="900" height="900">
+            <img src="images/summer-post-71.jpg" alt="Meet our Panelist post for Arpita Bhattacharya, Canada Life" loading="lazy" width="900" height="900">
+            <img src="images/summer-post-74.jpg" alt="Meet our Mentor post for Ari Rowland, Accenture" loading="lazy" width="900" height="900">
+            <img src="images/summer-post-82.jpg" alt="CQTA Hackathon 2026 Meet our Judges post" loading="lazy" width="900" height="900">
+            <img src="images/summer-post-89.jpg" alt="Meet our Panelist post for Greg Cento, Sun Life" loading="lazy" width="900" height="900">
+            <img src="images/summer-post-parasoft.jpg" alt="Proud to welcome our Bronze Sponsor Parasoft post" loading="lazy" width="900" height="900">
+            <img src="images/summer-post-92.jpg" alt="Meet our After-Hour Sponsor Tricentis post" loading="lazy" width="900" height="900">
+            <img src="images/summer-post-88.jpg" alt="CQTA Leadership and Executive Networking Reception invitation post" loading="lazy" width="900" height="900">
+          </div>
+          <div class="cnav"><button type="button" data-d="-1" aria-label="Previous post">&larr;</button><span class="count">1 / 9</span><button type="button" data-d="1" aria-label="Next post">&rarr;</button></div>
+        </div>
+        <figcaption><b>CQTA Summer Mega campaign</b>Part of 50+ posts: guest of honour, panelists, mentors, judges, sponsors and urgency posts like "early birds sold out".</figcaption>
+      </figure>
+    </div>
+
+    <div class="promos" id="promos">
+      <h3>Event promo and highlight videos</h3>
+      <p>Short vertical videos I made for Instagram and LinkedIn: promos to drive registrations, and a highlight reel to sell the next event.</p>
+      <div class="pgrid">
+        <figure><div class="pv"><video src="videos/promo-ai-real-estate.mp4" poster="images/promo-ai-real-estate-poster.jpg" controls playsinline preload="none" aria-label="AI in Real Estate mixer promo video"></video></div><figcaption><b>AI in Real Estate mixer</b>Venue walk-through promo</figcaption></figure>
+        <figure><div class="pv"><video src="videos/promo-ai-real-estate-teaser.mp4?v=2" poster="images/promo-ai-real-estate-teaser-poster.jpg?v=2" controls playsinline preload="none" aria-label="AI in Real Estate is calling teaser video"></video></div><figcaption><b>"AI in Real Estate is calling"</b>Teaser in a phone-call format</figcaption></figure>
+        <figure><div class="pv"><video src="videos/promo-soluna-may28.mp4" poster="images/promo-soluna-may28-poster.jpg" controls playsinline preload="none" aria-label="Join-us promo video for the May 28 mixer at Soluna"></video></div><figcaption><b>May 28 mixer at Soluna</b>Join-us invitation</figcaption></figure>
+        <figure><div class="pv"><video src="videos/promo-networking-mixer.mp4" poster="images/promo-networking-mixer-poster.jpg" controls playsinline preload="none" aria-label="Networking mixer promo video"></video></div><figcaption><b>Networking mixer</b>Night-out recap promo</figcaption></figure>
+        <figure><div class="pv"><video src="videos/ai-real-estate-highlights.mp4" poster="images/ai-real-estate-highlights-poster.jpg" controls playsinline preload="none" aria-label="Highlight reel from the AI in Real Estate mixer"></video></div><figcaption><b>AI in Real Estate mixer</b>Event highlight reel</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="singles">
+      <h3>Single posts</h3>
+      <p>Product posts for QScreen AI, plus a "Capital Markets Explained" series that turns financing news into plain language for retail investors.</p>
+      <div class="posts">
+        <a href="images/qscreen-post-scans.webp" target="_blank" rel="noopener"><img src="images/qscreen-post-scans.webp" alt="Post: 720,000+ real-world scans" loading="lazy" width="900" height="900"><span>Proof point</span></a>
+        <a href="images/qscreen-post-answers.webp" target="_blank" rel="noopener"><img src="images/qscreen-post-answers.webp" alt="Post: Four simple answers from a 90-second screening" loading="lazy" width="900" height="900"><span>Product explainer</span></a>
+        <a href="images/qscreen-post-hardware.webp" target="_blank" rel="noopener"><img src="images/qscreen-post-hardware.webp" alt="Post: AI screening shouldn't always require new hardware" loading="lazy" width="900" height="900"><span>Product benefit</span></a>
+        <a href="images/qscreen-post-unit.webp" target="_blank" rel="noopener"><img src="images/qscreen-post-unit.webp" alt="Post: What is a unit in a financing?" loading="lazy" width="900" height="900"><span>Capital Markets Explained</span></a>
+        <a href="images/qscreen-post-debt.webp" target="_blank" rel="noopener"><img src="images/qscreen-post-debt.webp" alt="Post: Shares for debt, explained" loading="lazy" width="900" height="900"><span>Capital Markets Explained</span></a>
+      </div>
+    </div>
+
+    <div class="adres">
+      <div>
+        <p class="rtag">Paid social · LinkedIn Ads</p>
+        <h3>Summer Mega Event ad campaign</h3>
+        <p>A four-week awareness campaign (June 3 to 30, 2026) on a CA$10 a day budget, targeted at quality engineering and tech leaders, driving clicks to the event page.</p>
+        <p class="muted">All three efficiency measures beat LinkedIn's typical benchmarks.</p>
+      </div>
+      <div class="adnums">
+        <div><b>CA$268</b><span>total spend</span></div>
+        <div><b>23,374</b><span>impressions</span></div>
+        <div><b>156</b><span>clicks to the event page</span></div>
+        <div><b>0.67%</b><span>click-through rate, vs 0.39 to 0.65% average</span></div>
+        <div><b>CA$1.72</b><span>cost per click, vs CA$5 to CA$12 average</span></div>
+      </div>
+    </div>
+    <div class="adres ev">
+      <div>
+        <p class="rtag">Paid ads · Event mixers</p>
+        <h3>Ticketing ad campaigns for three mixers</h3>
+        <p>Traffic campaigns at CA$10 a day, run in the 9 to 10 days before each event (April, May and October 2026) and pointed straight at the ticket page.</p>
+        <table class="adtbl"><thead><tr><th>Event</th><th>Spend</th><th>Impressions</th><th>Clicks</th><th>CTR</th><th>CPC</th></tr></thead><tbody>
+          <tr><td>Apr 23 mixer</td><td>CA$90</td><td>10,305</td><td>200</td><td>1.94%</td><td>CA$0.45</td></tr>
+          <tr><td>May 28 mixer</td><td>CA$100</td><td>9,351</td><td>126</td><td>1.35%</td><td>CA$0.80</td></tr>
+          <tr><td>Oct 8 mixer</td><td>CA$130</td><td>11,170</td><td>111</td><td>0.99%</td><td>CA$1.17</td></tr>
+        </tbody></table>
+      </div>
+      <div class="adnums">
+        <div><b>30,826</b><span>impressions</span></div>
+        <div><b>437</b><span>clicks to ticket pages</span></div>
+        <div><b>1.42%</b><span>average click-through rate</span></div>
+        <div><b>CA$0.73</b><span>average cost per click</span></div>
+        <div><b>CA$320</b><span>total spend across three events</span></div>
+      </div>
+    </div>
   </div>
-</div></section>
+</section>
 
-<section id="more"><div class="wrap">
-  <div class="sh"><span class="lbl">More work</span><h2>Beyond events</h2><p>The same skills, used for investor communications, product sales and automation.</p></div>
-  <div class="grid3">
-    <div class="card"><img src="images/qscreen-site-home.webp" alt="QScreen AI website home page" loading="lazy" width="1400" height="898">
-      <div class="in"><span class="k">Investor communications</span><h3>QScreen AI (CSE: QAI)</h3><p>Designed the website and run social media, video and the investor newsletter for a public company.</p><p class="res"><a href="https://q-screen.ai" target="_blank" rel="noopener">q-screen.ai →</a></p></div></div>
-    <div class="card"><img src="images/blacbiblio-email-automation.jpg" alt="Blacbiblio email automation in Brevo" loading="lazy" width="1600" height="1066">
-      <div class="in"><span class="k">Product marketing</span><h3>Blacbiblio</h3><p>Email, social and pitch campaigns for a school teaching kit that brought in good sales in late 2025 on a minimal budget.</p><p class="res"><b>10,659 emails delivered</b> · 37% open rate</p></div></div>
-    <div class="card"><img src="images/design-lejeune-website.jpg" alt="Lejeune Institute website I designed" loading="lazy" width="1600" height="1158">
-      <div class="in"><span class="k">AI, automation and web</span><h3>Systems behind the campaigns</h3><p>Sales Navigator lists, cleaning, Brevo sequences and AI-assisted content, saving an estimated CA$5,000+ a month. Also designed the Lejeune Institute and Thinking North websites.</p></div></div>
+<section id="email">
+  <div class="wrap">
+    <h2>Email and outreach automation</h2>
+    <p class="lede">I design outreach systems, not just emails: the list, the segments, the sequence and the follow-up that turn a cold contact into a registered attendee or a customer.</p>
+
+    <div class="auto">
+      <h3>My outreach automation system</h3>
+      <p>Built for CQTA's events and reused for product campaigns. Each step feeds the next, and every event makes the list better for the one after.</p>
+      <ol class="autoflow">
+        <li><b>Find</b><span>Search LinkedIn Sales Navigator by role, industry and region to build the target list.</span><i>Sales Navigator</i></li>
+        <li><b>Clean</b><span>Validate addresses and remove bounces before anything is sent, to protect deliverability.</span><i>List validation</i></li>
+        <li><b>Segment</b><span>Split past attendees, new prospects, speakers and sponsors so each gets the right message.</span><i>Brevo lists</i></li>
+        <li><b>Sequence</b><span>Automated emails timed to the event: invite, spotlight, full lineup, last chance, day-of.</span><i>Brevo automation</i></li>
+        <li><b>Convert and learn</b><span>Registrations come in through Eventbrite; opens and clicks shape the next send.</span><i>Reports</i></li>
+      </ol>
+      <div class="auto-stats">
+        <div><b>25,000+</b><span>contacts in the database</span></div>
+        <div><b>50+</b><span>automated emails built for Blacbiblio, CQTA, QScreen AI and other clients</span></div>
+        <div><b>64%</b><span>average open rate across Blacbiblio campaigns</span></div>
+        <div><b>57%</b><span>average open rate, QScreen AI investor newsletter</span></div>
+      </div>
+    </div>
+
+    <div class="mailshow">
+      <div class="mtabs" role="tablist" aria-label="Email examples">
+        <button type="button" role="tab" aria-selected="true" data-m="0">CQTA · Special guest</button>
+        <button type="button" role="tab" aria-selected="false" data-m="1">CQTA · Full lineup</button>
+        <button type="button" role="tab" aria-selected="false" data-m="5">Blacbiblio · Newsletter</button>
+        <button type="button" role="tab" aria-selected="false" data-m="2">Blacbiblio · Campaign</button>
+        <button type="button" role="tab" aria-selected="false" data-m="3">QScreen AI · Newsletter</button>
+      </div>
+      <div class="mstage">
+        <div class="mslide" data-m="0">
+          <a class="mframe" href="images/email-cqta-special-guest.webp" target="_blank" rel="noopener"><img src="images/email-cqta-special-guest.webp" alt="CQTA email: The CIO of Brampton is coming. Are you?" loading="lazy" width="659" height="2000"></a>
+          <div class="mtext"><p class="rtag">CQTA · Event campaign</p><h4>The CIO of Brampton is coming. Are you?</h4><p>A special-guest announcement sent three days before the event, built around one reason to come: a sitting city CIO on the panel. Discount code, date and venue sit above the fold, and the lineup repeats below for anyone still deciding.</p><ul><li>Written, designed and coded in HTML</li><li>Sent to segmented CQTA lists in Brevo</li><li>Part of a six-email countdown</li></ul><p class="hint">Hover the email to scroll it.</p></div>
+        </div>
+        <div class="mslide" data-m="1" hidden>
+          <a class="mframe" href="images/email-cqta-lineup.webp" target="_blank" rel="noopener"><img src="images/email-cqta-lineup.webp" alt="CQTA email: Every person in the room, the full lineup of speakers, panelists, MC and special guest" loading="lazy" width="659" height="3018"></a>
+          <div class="mtext"><p class="rtag">CQTA · Event campaign</p><h4>Every person in the room</h4><p>The full-lineup email, sent two days out. Each speaker gets a card with one line on why they're worth hearing, grouped by role, so a busy reader can skim the whole program in seconds.</p><ul><li>Eight speaker cards, colour-coded by role</li><li>Two calls to action with the community code</li><li>Same template as the rest of the sequence</li></ul><p class="hint">Hover the email to scroll it.</p></div>
+        </div>
+        <div class="mslide" data-m="2" hidden>
+          <a class="mframe flat" href="images/blacbiblio-email-automation.jpg" target="_blank" rel="noopener"><img src="images/blacbiblio-email-automation.jpg" alt="The Representation Matters email and the Brevo nurture automation workflow with campaign stats" loading="lazy" width="1600" height="1066"></a>
+          <div class="mtext"><p class="rtag">Blacbiblio · Product campaign</p><h4>Inclusive Education: Representation Matters</h4><p>Emails for an educational publisher promoting the ABC's of Canadian Black History Kit to teachers, with a nurture flow that follows up automatically based on who opened and clicked.</p><ul><li>10,659 delivered, 37% open rate, 8,068 clicks</li><li>Automated nurture branch in Brevo</li></ul><div class="minis"><a href="images/blacbiblio-results.jpg" target="_blank" rel="noopener"><img src="images/blacbiblio-results.jpg" alt="Brevo campaign report: 10,659 delivered, 37% open rate" loading="lazy" width="1600" height="1066"></a><a href="images/blacbiblio-email.jpg" target="_blank" rel="noopener"><img src="images/blacbiblio-email.jpg" alt="The Inclusive Education email on a tablet" loading="lazy" width="1600" height="1066"></a></div></div>
+        </div>
+        <div class="mslide" data-m="3" hidden>
+          <a class="mframe" href="images/qscreen-newsletter.webp" target="_blank" rel="noopener"><img src="images/qscreen-newsletter.webp" alt="The QAI Signal Issue 04, October 2026" loading="lazy" width="1100" height="5365"></a>
+          <div class="mtext"><p class="rtag">QScreen AI · Investor newsletter</p><h4>The QAI Signal, Issue 04</h4><p>A monthly investor newsletter for a CSE-listed company. Each issue turns financing news and filings into plain language, with a by-the-numbers section up top for readers who only skim.</p><ul><li>Four issues written, designed and sent</li><li>26% average open rate on the main shareholder list</li></ul><p class="hint">Hover the email to scroll it.</p></div>
+        </div>
+        <div class="mslide" data-m="5" hidden>
+          <a class="mframe" href="images/email-blacbiblio-newsletter.webp" target="_blank" rel="noopener"><img src="images/email-blacbiblio-newsletter.webp" alt="Blacbiblio Monthly Newsletter Issue 1: Teach Year-Round, Black Canadian History in Action" loading="lazy" width="700" height="3788"></a>
+          <div class="mtext"><p class="rtag">Blacbiblio · LinkedIn newsletter</p><h4>Teach Year-Round: Black Canadian History in Action</h4><p>The first issue of a monthly newsletter for teachers and school leaders, timed to Ontario's new Black history curriculum. It mixes classroom ideas with the ABC's of Canadian Black History Kit, so each issue educates first and sells second.</p><ul><li>Monthly series, written and designed in-house</li><li>Published as a LinkedIn newsletter</li></ul><p class="hint">Hover the newsletter to scroll it.</p></div>
+        </div>
+        </div>
+      </div>
+
+    <div class="countdown">
+      <h3>CQTA: the final-week countdown</h3>
+      <p>How the six automated emails for the October 1 event were timed.</p>
+      <div class="track">
+        <div><b>Four days out</b>Announcement</div>
+        <div><b>Three days out</b>Special guest spotlight</div>
+        <div><b>Two days out</b>Full lineup</div>
+        <div><b>One day out</b>Last chance</div>
+        <div class="hot"><b>Event morning</b>Day-of reminder</div>
+        <div><b>Event night</b>Post-event thank you</div>
+      </div>
+      <div class="suite">
+        <h3>Summer Mega Event: the full email suite</h3>
+        <div class="suite-cols">
+          <div><b>Before the event</b><ul><li>Complimentary ticket emails to each of the four sponsors</li><li>Co-marketing emails with Parasoft, Perforce, TTC Global and Tricentis</li><li>Attendee update with the agenda, hackathon timing and B2B sessions</li><li>After-hours RSVP with its own promo code</li></ul></div>
+          <div><b>After the event</b><ul><li>Thank-you email to all 90 attendees in Brevo, with photos and a feedback form</li><li>Personal thank-you notes to sponsors and speakers</li><li>Post-event report with results and next steps for CQTA</li></ul></div>
+        </div>
+      </div>
+    </div>
   </div>
-</div></section>
+</section>
 
-<section id="toolkit"><div class="wrap">
-  <div class="sh"><span class="lbl">Toolkit</span><h2>What I use every day</h2></div>
-  <div class="grid4 tk">
-    <div><h3>Events</h3><ul><li>Eventbrite and Luma</li><li>Sponsors and speakers</li><li>Vendors, venues and budgets</li><li>Conference booths</li><li>Event ROI reporting</li></ul></div>
-    <div><h3>Email and CRM</h3><ul><li>HubSpot CRM</li><li>Brevo, Klaviyo, Mailchimp</li><li>LinkedIn Sales Navigator</li><li>Segmentation and deliverability</li></ul></div>
-    <div><h3>Social and ads</h3><ul><li>LinkedIn and Meta Ads</li><li>LinkedIn, Instagram, X</li><li>Content calendars</li><li>LinkedIn analytics, GA4</li></ul></div>
-    <div><h3>Design and AI</h3><ul><li>Adobe Creative Cloud, Canva</li><li>Framer, HTML, CSS</li><li>Video editing</li><li>Claude and AI automation</li></ul></div>
+<section id="design">
+  <div class="wrap">
+    <h2>Design, web and video</h2>
+    <p class="lede">I design and build the assets my campaigns need myself: websites, social graphics, emails, print and video.</p>
+
+    <div class="browser">
+      <div class="btabs" role="tablist" aria-label="Websites">
+        <button type="button" role="tab" aria-selected="true" data-b="0">QScreen AI</button>
+        <button type="button" role="tab" aria-selected="false" data-b="3">Lejeune Institute</button>
+        <button type="button" role="tab" aria-selected="false" data-b="4">Thinking North</button>
+      </div>
+      <div class="bwin">
+        <div class="bbar"><i></i><i></i><i></i><span class="burl">q-screen.ai</span></div>
+        <div class="bview">
+          <img data-b="0" src="images/qscreen-site-home.webp" alt="QScreen AI homepage with the QAI Platform headline and a purple signal-wave banner" loading="lazy" width="1400" height="898">
+          <img data-b="3" src="images/design-lejeune-website.jpg" alt="Lejeune Institute homepage: Preserving Black Narratives, Shaping Canadian History" loading="lazy" width="1600" height="1158" hidden>
+          <img data-b="4" src="images/design-thinking-north-website.jpg" alt="Thinking North homepage: Invest in Freedom, Live by Design" loading="lazy" width="1600" height="847" hidden>
+        </div>
+      </div>
+      <div class="bcopy">
+        <div>
+          <p class="rtag">Featured · QScreen AI, listed on the CSE</p>
+          <h3>Website, social and newsletter for a public company</h3>
+          <p>I designed and built the QScreen AI website, and I design and run its social media and investor newsletter, so the company looks the same wherever an investor meets it.</p>
+        </div>
+        <dl class="facts">
+          <dt>My role</dt><dd>Designer and developer</dd>
+          <dt>Tools</dt><dd>Framer, Adobe Creative Cloud, Canva</dd>
+          <dt>Also built</dt><dd>Lejeune Institute website, Thinking North redesign</dd>
+          <dt>Live sites</dt><dd class="live"><a href="https://q-screen.ai" target="_blank" rel="noopener">q-screen.ai &rarr;</a><a href="https://lejeuneinstitute.ca" target="_blank" rel="noopener">lejeuneinstitute.ca &rarr;</a><a href="https://thinkingnorth.com/" target="_blank" rel="noopener">thinkingnorth.com &rarr;</a></dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="vimeo">
+      <h3>Brand and product videos</h3>
+      <p>Commercial work I directed and produced through BL Digital and Creatives.</p>
+      <div class="vgrid"><figure><div class="vm"><iframe src="https://player.vimeo.com/video/1087630527?dnt=1&title=0&byline=0&portrait=0" title="Jackson-Triggs product shoot" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div><figcaption><b>Jackson-Triggs product shoot</b>Creative direction and production for a Canadian wine brand</figcaption></figure><figure><div class="vm"><iframe src="https://player.vimeo.com/video/1087632596?dnt=1&title=0&byline=0&portrait=0" title="Austropical product video" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div><figcaption><b>Austropical product video</b>Directed a product film for a food brand</figcaption></figure><figure><div class="vm"><iframe src="https://player.vimeo.com/video/1087632614?dnt=1&title=0&byline=0&portrait=0" title="Austropical logo reveal" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div><figcaption><b>Austropical logo reveal</b>Directed a short brand reveal</figcaption></figure><figure><div class="vm"><iframe src="https://player.vimeo.com/video/1118540262?dnt=1&title=0&byline=0&portrait=0" title="Digy4 internship testimonials" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div><figcaption><b>Digy4 internship testimonials</b>Story-led testimonial video for a tech company</figcaption></figure></div>
+    </div>
+
+    <div class="print">
+      <h3>Print and branding</h3>
+      <p>Almas Lighting: a 16-page wholesaler catalog with pricing, SKUs and a QR code for every product. Blush: branding and packaging for a sparkling juice.</p>
+      <div class="posts pages six">
+        <a href="images/almas-cover.jpg" target="_blank" rel="noopener"><img src="images/almas-cover.jpg" alt="Almas Lighting catalog cover" loading="lazy" width="1000" height="1294"><span>Almas · Cover</span></a>
+        <a href="images/almas-about.jpg" target="_blank" rel="noopener"><img src="images/almas-about.jpg" alt="Almas Lighting brand story page" loading="lazy" width="1000" height="1294"><span>Almas · Brand story</span></a>
+        <a href="images/almas-pathlights.jpg" target="_blank" rel="noopener"><img src="images/almas-pathlights.jpg" alt="Almas Lighting pathlights product page" loading="lazy" width="1000" height="1294"><span>Almas · Product page</span></a>
+        <a href="images/almas-hardscape.jpg" target="_blank" rel="noopener"><img src="images/almas-hardscape.jpg" alt="Almas Lighting hardscape product page" loading="lazy" width="1000" height="1294"><span>Almas · Product page</span></a>
+        <a href="images/almas-back.jpg" target="_blank" rel="noopener"><img src="images/almas-back.jpg" alt="Almas Lighting back cover" loading="lazy" width="1000" height="1294"><span>Almas · Back cover</span></a>
+        <a href="images/design-blush-cans.jpg" target="_blank" rel="noopener"><img src="images/design-blush-cans.jpg" alt="Three Blush sparkling juice cans" loading="lazy" width="1600" height="1200" style="object-position:center 45%"><span>Blush · Packaging</span></a>
+      </div>
+    </div>
   </div>
-  <div class="grid2" style="margin-top:40px">
-    <div class="tk"><h3>Certifications</h3><ul><li>Google Analytics (GA4)</li><li>Google Ads Search</li><li>HubSpot Email Marketing and Inbound Marketing</li><li>Anthropic Academy: Claude courses</li></ul></div>
-    <div class="tk"><h3>Education</h3><ul><li>Diploma, Multimedia Design and Development (Honours), Humber College, Toronto</li></ul></div>
+</section>
+
+<section id="events">
+  <div class="wrap">
+    <h2>Events</h2>
+    <p class="lede">Industry conferences, panels and networking events I've planned and marketed in Toronto, starting with my main client, CQTA.</p>
+
+    <!-- DEEP DIVE 1: CQTA -->
+    <article class="deep">
+      <div class="shots">
+        <figure class="big"><img src="images/cqta-panel.webp" alt="Five panelists seated on stage at the CQTA AI adoption event in Mississauga" loading="lazy" width="1600" height="1067">
+          <div class="stubtag"><span>The Real AI Adoption Curve</span><b>Oct 2026</b></div></figure>
+        <figure><img src="images/cqta-keynote.webp" alt="Speaker at a Mississauga podium addressing a seated audience" loading="lazy" width="1000" height="667"></figure>
+        <figure><img src="images/cqta-group.webp" alt="Group photo of attendees and speakers in front of a CQTA Follow Us slide" loading="lazy" width="1000" height="750"></figure>
+        <figcaption>CQTA panel event, Mississauga, October 2026</figcaption>
+      </div>
+      <div class="in">
+        <span class="feat">Featured client · Sold out at 150 seats</span>
+        <h3>Quarterly industry events for CQTA</h3>
+        <p class="where">Canadian Quality &amp; Testing Association, Toronto, 2024 to present</p>
+        <p class="challenge"><b>The challenge</b>Fill a 150-seat room every quarter with a niche professional audience, and grow that audience organically.</p>
+        <dl class="facts">
+          <dt>My role</dt><dd>Event Marketing Lead (contract)</dd>
+          <dt>Worked with</dt><dd>CQTA organizers, speakers, sponsors and venue teams</dd>
+          <dt>Audience</dt><dd>Quality engineering and testing leaders</dd>
+        </dl>
+        <h4>What I did</h4>
+        <ul>
+          <li>Run marketing for every quarterly event: event pages, ticketing, social media, email campaigns and outreach.</li>
+          <li>Led all marketing and communications for the Summer Mega Event at TELUS Harbour: 110 tickets sold, 50+ designed campaign posts, a LinkedIn ad campaign and the full email suite.</li>
+          <li>Marketed an AI-adoption panel with speakers from TD, BMO, Accenture, Thomson Reuters and the City of Brampton.</li>
+          <li>Built a repeatable playbook, so each new event launches from a tested structure.</li>
+        </ul>
+        <div class="result"><b>Result:</b> sold-out events at 150-person capacity, and LinkedIn growth from 300 to 1,596 followers in one year with no paid spend.</div>
+      </div>
+
+      <div class="process">
+        <h4>Every CQTA event I've worked on</h4>
+        <p>Five events, newest first. The Summer Mega Event was CQTA's flagship of the year.</p>
+        <article class="runs-mega">
+          <div class="rstub"><b>Jun 29</b><span>2026</span></div>
+          <div class="rin">
+            <p class="rtag">Flagship · Summer Mega Event</p>
+            <h5>AI in Canadian TestOps and DevOps: What's real, what's not?</h5>
+            <p class="rwhere">TELUS Harbour, 25 York St, Toronto · 11 AM to 7 PM, then an after-hours reception</p>
+            <p>A full-day program: a quality engineering hackathon, B2B mentorship sessions, two keynotes, a leadership panel and prize distribution.</p>
+            <dl class="rfacts">
+              <dt>Guest of honour</dt><dd>Hesham Fahmy, EVP, COO and CIO, TELUS</dd>
+              <dt>Keynotes</dt><dd>Arpita Bhattacharya, Canada Life · Pallab Datta, TCS</dd>
+              <dt>Panel</dt><dd>TELUS, Canada Life, Sun Life, NiyaSoft</dd>
+              <dt>Judges and mentors</dt><dd>Leaders from BMO, TELUS, CIBC, TD, Accenture, Moneris and Digy4</dd>
+              <dt>Sponsors</dt><dd>TELUS, Tricentis, Parasoft, Perforce, TTC Global</dd>
+            </dl>
+            <div class="rstats">
+              <div><b>110</b><span>tickets sold on Eventbrite</span></div>
+              <div><b>50+</b><span>campaign posts designed</span></div>
+              <div><b>23,374</b><span>paid LinkedIn impressions</span></div>
+              <div><b>44,914</b><span>organic impressions during the campaign</span></div>
+            </div>
+          </div>
+          <div class="rmedia">
+            <a href="images/summer-group.jpg" target="_blank" rel="noopener"><img src="images/summer-group.jpg" alt="Group photo of attendees, speakers and sponsors at the CQTA Summer Mega Event, TELUS Harbour" loading="lazy" width="1600" height="1067"></a>
+            <a href="images/summer-panel.jpg" target="_blank" rel="noopener"><img src="images/summer-panel.jpg" alt="Leadership panel on stage at the Summer Mega Event" loading="lazy" width="1200" height="679"></a>
+            <a href="images/summer-hackathon.jpg" target="_blank" rel="noopener"><img src="images/summer-hackathon.jpg" alt="Hackathon teams working at the Summer Mega Event" loading="lazy" width="1000" height="663"></a>
+            <a href="images/summer-booth-perforce.jpg" target="_blank" rel="noopener"><img src="images/summer-booth-perforce.jpg" alt="Perforce sponsor booth at the Summer Mega Event" loading="lazy" width="1000" height="704"></a>
+            <a href="images/summer-sponsors-screen.jpg" target="_blank" rel="noopener"><img src="images/summer-sponsors-screen.jpg" alt="Sponsors highlight screen at the Summer Mega Event: TELUS, TTC, Parasoft, Perforce and Tricentis" loading="lazy" width="1000" height="637"></a>
+          </div>
+        </article>
+        <div class="runs">
+          <div class="run"><div class="rstub"><b>Oct 1</b><span>2026</span></div><div><h5>The Real AI Adoption Curve: Wins, Failures, Costs and Lessons Learned</h5><p>C Banquets, Mississauga · 1 to 5 PM</p><p class="who">Speakers from Digy4, TD and TTC Global; MC from Accenture; panelists from Accenture, BMO, TTC Global and Thomson Reuters; special guest the CIO of the City of Brampton. Gold sponsor Invest Mississauga.</p></div></div>
+          <div class="run"><div class="rstub"><b>Mar 12</b><span>2026</span></div><div><h5>Governance Model for Scaled QA Automation</h5><p>C Banquets, Mississauga · 4 to 7 PM</p><p class="who">Sponsors: Invest Mississauga and Parasoft.</p></div></div>
+          <div class="run"><div class="rstub"><b>Nov 12</b><span>2025</span></div><div><h5>Next-Gen Assurance: Agentic Intelligence in Quality Engineering</h5><p>OneEleven, 325 Front St W, Toronto · 4 to 7 PM</p></div></div>
+          <div class="run"><div class="rstub"><b>Jun 4</b><span>2025</span></div><div><h5>Revolutionizing Software Quality: AI, Shift Left and DevOps</h5><p>OneEleven, 325 Front St W, Toronto</p></div></div>
+        </div>
+      </div>
+
+      <div class="process">
+        <h4>Watch</h4>
+        <p>Promotional and networking videos from CQTA events.</p>
+        <figure class="wvid"><div class="wbox"><video src="videos/cqta-oct1-promo.mp4" poster="images/cqta-oct1-promo-poster.jpg" controls playsinline preload="metadata" aria-label="Promo video for CQTA's October 1, 2026 event, The Real AI Adoption Curve"></video></div><figcaption><b>Event promo: The Real AI Adoption Curve, October 1, 2026</b>A two-minute promo cut from past CQTA footage, posted on LinkedIn to drive registrations. <a href="https://www.linkedin.com/feed/update/urn:li:activity:7507614578088787969" target="_blank" rel="noopener">See the post on LinkedIn &rarr;</a></figcaption></figure>
+        <div class="videos tall">
+          <figure><div class="vbox"><video src="videos/cqta-highlights.mp4" poster="images/cqta-highlights-poster.jpg" controls playsinline preload="metadata" aria-label="CQTA event highlights video"></video></div><figcaption>Event highlights</figcaption></figure>
+          <figure><div class="vbox"><video src="videos/cqta-networking.mp4#t=0.1" controls playsinline preload="metadata" aria-label="CQTA networking video"></video></div><figcaption>Networking at CQTA</figcaption></figure>
+          <figure><div class="vbox"><video src="videos/cqta-speaker-interview.mp4" poster="images/cqta-speaker-interview-poster.jpg" controls playsinline preload="metadata" aria-label="Speaker interview filmed at CQTA's Next-Gen Assurance event at OneEleven"></video></div><figcaption>Speaker interview at OneEleven</figcaption></figure>
+        </div>
+        <p class="seealso">The social campaign and emails for these events are in <a href="#social">Social media</a> and <a href="#email">Email and outreach</a>.</p>
+      </div>
+    </article>
+
+    <h3 class="subhead">More events I've marketed and run</h3>
+    <p class="lede" style="margin-bottom:18px">Networking events and mixers in Toronto, delivered through BL Digital and Creatives. On each one I handled marketing and the digital side end to end, from promotion and ticketing to working with venue managers, booking dates and hosting on the night.</p>
+    <div class="evstats"><div><b>100+</b><span>registrations per event</span></div><div><b>130+</b><span>guests at the May 28 Toronto Tech Week mixer</span></div><div><b>90+</b><span>guests at AI in Real Estate</span></div><div><b>80+</b><span>guests at each Big Business mixer</span></div></div>
+    <ol class="history" aria-label="Event history">
+      <li><b>Jul 25, 2024</b><span>Startup, Tech, Investor and Entrepreneurs Networking Extravaganza, my first event</span></li>
+      <li><b>Nov 30, 2024</b><span>Big Business Networking Mixer launches at Lavelle, the first of four</span></li>
+      <li><b>Mar 27, 2025</b><span>Lejeune Institute launch event</span></li>
+      <li><b>Apr 23, 2026</b><span>AI, Tech and Startups mixer at Parc Ave</span></li>
+      <li><b>May 28, 2026</b><span>AI, Tech and Startups × AI in Real Estate Mixer, a Toronto Tech Week partner event</span></li>
+      <li><b>Oct 8, 2026</b><span>AI in Real Estate, Construction and Trade Mixer</span></li>
+    </ol>
+    <div class="work">
+      <article class="case wide" data-tags="events">
+        <a class="banner" href="images/jul24-group.jpg" target="_blank" rel="noopener"><img src="images/jul24-group.jpg" alt="Group photo of attendees at the Startup, Tech, Investor and Entrepreneurs Networking Extravaganza, July 25, 2024" loading="lazy" width="1024" height="768"></a>
+        <div class="in">
+          <p class="rtag">Where it started</p>
+          <h3>Startup, Tech, Investor and Entrepreneurs Networking Extravaganza</h3>
+          <p class="where">Rooftop venue, Toronto, July 25, 2024</p>
+          <p>My first event: a summer rooftop mixer that brought founders, tech professionals and investors together. I ran the promotion and ticketing and helped host on the night. It set up the format for every BLDC mixer after it.</p>
+          <div class="evphotos two"><a href="images/jul24-crowd.jpg" target="_blank" rel="noopener"><img src="images/jul24-crowd.jpg" alt="Guests networking at the bar during the July 2024 event" loading="lazy" width="1024" height="768"></a><a href="images/jul24-rooftop.jpg" target="_blank" rel="noopener"><img src="images/jul24-rooftop.jpg" alt="Rooftop crowd at the July 2024 event" loading="lazy" width="1024" height="768"></a></div>
+          <div class="chips"><span>First event</span><span>Promotion</span><span>Ticketing</span><span>Hosting</span></div>
+        </div>
+      </article>
+      <article class="case" data-tags="events">
+        <a class="banner" href="images/bigbiz-lavelle-group.jpg" target="_blank" rel="noopener"><img src="images/bigbiz-lavelle-group.jpg" alt="Group photo of guests at a Big Business Networking Mixer on the Lavelle rooftop, Toronto" loading="lazy" width="1600" height="840"></a>
+        <div class="in">
+          <h3>Big Business Networking Mixer series</h3>
+          <p class="where">Toronto · four events, November 2024 to February 2026 · Lavelle and King Street West</p>
+          <p>A networking series for founders, startups, business owners and investors, drawing 80+ guests each time. The first event sold out. I designed the brand and social campaign, ran ticketing and promotion, and worked with each venue on dates and setup.</p>
+          <div class="evmedia"><div class="pv"><video src="videos/bigbiz-speaker-reel.mp4" poster="images/bigbiz-speaker-reel-poster.jpg" controls playsinline preload="none" aria-label="Speaker reel from a Big Business mixer, with motion graphics"></video></div><div class="evphotos stack two"><a href="images/bb1-lavelle.jpg" target="_blank" rel="noopener"><img src="images/bb1-lavelle.jpg" alt="Guests at the first Big Business mixer at Lavelle, November 30, 2024" loading="lazy" width="768" height="1024"></a><a href="images/event-big-business.jpg" target="_blank" rel="noopener"><img src="images/event-big-business.jpg" alt="Event banner I designed for the February 26, 2026 Big Business mixer" loading="lazy" width="1400" height="787" style="object-position:left center"></a></div></div><p class="vcap">Speaker reel I edited for social, with motion graphics.</p>
+          <div class="chips"><span>Event series</span><span>Branding</span><span>Ticketing</span><span>Hosting</span></div>
+        </div>
+      </article>
+      <article class="case" data-tags="events">
+        <a class="banner" href="images/event-ai-real-estate.jpg" target="_blank" rel="noopener"><img src="images/event-ai-real-estate.jpg" alt="Event banner: AI in Real Estate Networking Event for founders, tech leaders and investors, Thursday October 8, 2026, Soluna Toronto" loading="lazy" width="1400" height="787"></a>
+        <div class="in">
+          <h3>AI in Real Estate, Construction and Trade Mixer</h3>
+          <p class="where">Soluna, Toronto, October 8, 2026</p>
+          <p>A mixer for founders, tech leaders and investors in real estate, construction and the trades, with 90+ guests. I ran the marketing and digital execution, including two promo videos and a highlight reel (see <a href="#promos">event videos</a>).</p>
+          <div class="evphotos tall"><a href="images/oct8-guests.jpg" target="_blank" rel="noopener"><img src="images/oct8-guests.jpg" alt="Guests talking at the AI in Real Estate mixer, Soluna, October 8, 2026" loading="lazy" width="900" height="1600"></a><a href="images/oct8-entrance.jpg" target="_blank" rel="noopener"><img src="images/oct8-entrance.jpg" alt="Guests at the Soluna entrance under the neon sign" loading="lazy" width="900" height="1600"></a><a href="images/oct8-crowd.jpg" target="_blank" rel="noopener"><img src="images/oct8-crowd.jpg" alt="The room filling up at the AI in Real Estate mixer" loading="lazy" width="900" height="1600"></a></div>
+          <div class="chips"><span>Promotion</span><span>Video</span><span>Venue coordination</span></div>
+        </div>
+      </article>
+      <article class="case" data-tags="events">
+        <a class="banner" href="images/event-ai-tech-startups.jpg" target="_blank" rel="noopener"><img src="images/event-ai-tech-startups.jpg" alt="Event banner for the May 28, 2026 mixer at Soluna Toronto" loading="lazy" width="1400" height="787"></a>
+        <div class="in">
+          <img class="ttw" src="images/ttw2026-partner-badge.png" alt="Toronto Tech Week 2026, Official Event Partner badge" width="669" height="318" loading="lazy">
+          <h3>AI, Tech and Startups × AI in Real Estate Mixer</h3>
+          <p class="where">Soluna, Toronto, May 28, 2026 · 6 to 10 PM · Official event partner of Toronto Tech Week 2026</p>
+          <p>A joint mixer that brought our AI, Tech and Startups and AI in Real Estate communities into one room: founders, tech leaders, investors and real estate professionals. It ran as one of the biggest community collaborations of Toronto Tech Week, with 130+ guests. I handled promotion, ticketing, the venue booking and hosting.</p>
+          <figure class="cvid"><div class="wbox"><video src="videos/ai-tech-startups-recap.mp4" poster="images/ai-tech-startups-recap-poster.jpg" controls playsinline preload="metadata" aria-label="Thank-you recap video from the AI, Tech and Startups mixer at Soluna"></video></div><figcaption>Thank-you recap video I made for attendees after the event</figcaption></figure>
+          <div class="chips"><span>Networking</span><span>Promotion</span><span>Hosting</span></div>
+        </div>
+      </article>
+      <article class="case" data-tags="events">
+        <a class="banner" href="images/event-lejeune-launch.jpg" target="_blank" rel="noopener"><img src="images/event-lejeune-launch.jpg" alt="Event banner: Black Founders and Entrepreneurs Networking Event, Lejeune Institute of Canadian Black History Education, Thursday March 27, 2025" loading="lazy" width="940" height="470" style="object-position:left center"></a>
+        <div class="in">
+          <h3>Launch Event: Lejeune Institute of Canadian Black History Education</h3>
+          <p class="where">Toronto, March 27, 2025</p>
+          <p>A Black Founders and Entrepreneurs Networking Event to launch the institute, uniting founders, entrepreneurs, educators, changemakers and investors. I ran the marketing, event promo video and digital execution.</p>
+          <div class="evphotos"><a href="images/lejeune-group.jpg" target="_blank" rel="noopener"><img src="images/lejeune-group.jpg" alt="Group photo at the Lejeune Institute launch event" loading="lazy" width="1000" height="750"></a><a href="images/lejeune-speaker.jpg" target="_blank" rel="noopener"><img src="images/lejeune-speaker.jpg" alt="Speaker addressing guests at the Lejeune launch" loading="lazy" width="600" height="800"></a><a href="images/lejeune-room.jpg" target="_blank" rel="noopener"><img src="images/lejeune-room.jpg" alt="Guests at tables during the Lejeune launch" loading="lazy" width="600" height="800"></a></div>
+          <div class="chips"><span>Launch event</span><span>Networking</span><span>Community</span></div>
+        </div>
+      </article>
+    </div>
   </div>
-</div></section>
+</section>
 
-<section id="about"><div class="wrap about">
-  <img src="images/sashya-paudel.jpg" alt="Sashya Paudel" loading="lazy" width="800" height="1200">
-  <div>
-    <span class="lbl">About</span>
-    <h2>Hi, I'm Sashya.</h2>
-    <p>I'm a Toronto marketing professional who specializes in events. I run the digital side that fills a room, from social campaigns, email automation and paid ads to design and video, and the coordination with venues, speakers and sponsors that makes the day work.</p>
-    <p>I started in content and community work in Nepal, led marketing at an EdTech company, and have marketed events in Toronto since 2024. I also volunteer as Toronto chapter lead for The Great Nepali Diaspora.</p>
+<section id="funnel">
+  <div class="wrap">
+    <h2>How I run a campaign</h2>
+    <p class="lede">Every campaign I run follows the same five layers, whether it sells an event ticket, a product or a newsletter sign-up. Each layer hands people to the next. Pick a layer to see what happens in it.</p>
+    <div class="funnel-wrap">
+      <ol class="funnel" role="tablist" aria-label="Event marketing funnel">
+        <li><button type="button" role="tab" aria-selected="true" data-i="0" style="--w:100%"><b>Reach</b><span>Paid and organic social</span></button></li>
+        <li><button type="button" role="tab" aria-selected="false" data-i="1" style="--w:88%"><b>Engage</b><span>Event page and spotlights</span></button></li>
+        <li><button type="button" role="tab" aria-selected="false" data-i="2" style="--w:76%"><b>Outreach</b><span>Automated, segmented email</span></button></li>
+        <li><button type="button" role="tab" aria-selected="false" data-i="3" style="--w:64%"><b>Convert</b><span>Tickets and countdown</span></button></li>
+        <li><button type="button" role="tab" aria-selected="false" data-i="4" style="--w:52%"><b>Retain</b><span>Follow-up and next event</span></button></li>
+      </ol>
+      <div class="fpanel" id="fpanel" role="tabpanel" aria-live="polite"></div>
+    </div>
+    <div class="beyond">
+      <h3>The same process works for any campaign</h3>
+      <p>The layers stay the same whether the goal is a ticket, a product sale or an investor's attention. For Blacbiblio, it sold a teaching kit to schools. For QScreen AI, it keeps shareholders informed between financial reports.</p>
+      <div class="strat">
+        <div><b>Market intelligence</b><span>Who the audience is, where they spend time and what they already attend.</span></div>
+        <div><b>Competitor analysis</b><span>Other events and brands in the space: their dates, pricing, speakers and messaging.</span></div>
+        <div><b>Campaign strategy</b><span>Which channel does which job, in what order, and what each layer has to deliver.</span></div>
+        <div><b>Paid social</b><span>Facebook and Instagram campaigns in Meta Ads Manager, targeted by role, interest and location.</span></div>
+      </div>
+    </div>
   </div>
-</div></section>
+</section>
 
-<section class="contact" id="contact"><div class="wrap">
-  <h2>Hiring for an event or marketing role?</h2>
-  <p>I'm available now for full-time roles in Toronto. Email sashyaaofficial@gmail.com or download my CV.</p>
-  <div class="btns"><a class="btn pri" href="mailto:sashyaaofficial@gmail.com">Email me</a><a class="btn" href="Sashya_Paudel_CV_Event_Marketing.pdf" download>Download CV</a></div>
-</div></section>
+<section id="toolkit">
+  <div class="wrap">
+    <h2>Toolkit</h2>
+    <p class="lede">The tools I use every week, grouped by the part of the job they cover.</p>
+    <div class="kit">
+      <div><h3>Social and ads</h3><ul><li>LinkedIn, Instagram, Facebook, X</li><li>Meta Ads Manager and LinkedIn Ads</li><li>Native analytics and GA4</li><li>Organic growth</li></ul></div>
+      <div><h3>Email and CRM</h3><ul><li>Brevo, Klaviyo, Mailchimp</li><li>HubSpot</li><li>LinkedIn Sales Navigator</li><li>Segmentation and automated sequences</li></ul></div>
+      <div><h3>Coordination</h3><ul><li>Content calendars</li><li>Asana and Google Workspace</li><li>Excel and Google Sheets</li><li>Deadlines, approvals and reporting</li></ul></div>
+      <div><h3>Design, web and video</h3><ul><li>Adobe Creative Cloud</li><li>Canva</li><li>Framer, HTML, CSS</li><li>Short-form video</li></ul></div>
+      <div><h3>Events</h3><ul><li>Eventbrite and Luma</li><li>Sponsor and speaker coordination</li><li>Venue and vendor bookings</li><li>Event day and post-event comms</li></ul></div>
+    </div>
+    <div class="aiuse">
+      <h3>How I use AI</h3>
+      <p>I use Claude and other AI tools every day to draft copy, research audiences, build workflows and automate repeat work. Every output is reviewed and edited by me. This portfolio was designed and built with AI-assisted tools.</p>
+    </div>
+    <div class="certs">
+      <h3>Education</h3>
+      <ul class="edu">
+        <li><b>Diploma, Multimedia Design and Development (Honours)</b><span>Humber College, Toronto</span></li>
+              </ul>
+      <h3>Certifications</h3>
+      <ul>
+        <li>Google Analytics (GA4)</li>
+        <li>Google Ads Search</li>
+        <li>HubSpot Email Marketing and Inbound Marketing</li>
+        <li>Anthropic Academy: Claude courses</li>
+        <li>YouTube SEO and Algorithm Mastery</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
-<footer><div class="wrap">Sashya Paudel, Toronto · <a href="https://www.linkedin.com/in/hi-i-amsashya-paudel" target="_blank" rel="noopener">LinkedIn</a></div></footer>
+<section id="about">
+  <div class="wrap about">
+    <img class="headshot" src="images/sashya-paudel.jpg?v=2" alt="Sashya Paudel" width="800" height="1200" loading="lazy">
+    <div>
+      <h2>About me</h2>
+      <p>I'm a Toronto-based marketing coordinator. I like being the person who keeps a campaign moving: planning the calendar, making the content, chasing approvals, publishing on time and reporting what worked. My work covers social media, email, design, video and events.</p>
+      <p>I studied multimedia design and development at Humber College, so I build the assets and systems behind a campaign myself instead of handing them off.</p>
+      <p>Since 2024 I've marketed industry events for CQTA, run email and social programs for clients including Blacbiblio and QScreen AI, and helped run networking events across the city. Outside work, I volunteer as Toronto chapter lead for The Great Nepali Diaspora, a community of Nepali professionals.</p>
+    </div>
+  </div>
+</section>
+
+<section id="path">
+  <div class="wrap">
+    <h2>From content to coordination</h2>
+    <p class="lede">Each step added a skill I use as a marketing coordinator today.</p>
+    <ol class="path">
+      <li><b>2019</b><span>Content creation</span><p>TechSathi and Girls in Tech Nepal, writing, outreach and community work.</p></li>
+      <li><b>2020</b><span>Design, web and outreach</span><p>Open My Network, New York, programs for NYC public schools.</p></li>
+      <li><b>2020 to 2023</b><span>Marketing management</span><p>Danson Solutions and ChimpVine, from marketing project manager to marketing director.</p></li>
+      <li><b>2023</b><span>Automation and email</span><p>Email campaigns, newsletters and websites for clients including Blacbiblio and QScreen AI.</p></li>
+      <li><b>2024</b><span>Campaigns and events</span><p>CQTA social, email and event campaigns, with events sold out at 150-person capacity.</p></li>
+    </ol>
+  </div>
+</section>
+
+
+
+<section id="contact" style="border-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <h2>Hiring a marketing coordinator?</h2>
+        <p>I'm available for full-time roles in Toronto. My CV has the full details, or email me to set up a conversation.</p>
+      </div>
+      <div class="btns">
+        <a class="btn primary" href="Sashya_Paudel_CV_Event_Marketing.pdf" download>Download CV</a>
+        <a class="btn ghost" href="mailto:sashyaaofficial@gmail.com">Email Sashya</a>
+      </div>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap">Sashya Paudel, Toronto. <a href="https://www.linkedin.com/in/hi-i-am-sashya-paudel" target="_blank" rel="noopener">LinkedIn</a>.</div></footer>
 
 <script>
-{
-const L=[["td","TD"],["bmo","BMO"],["accenture","Accenture"],["thomson-reuters","Thomson Reuters"],["telus","TELUS"],["tricentis","Tricentis"],["parasoft","Parasoft"],["perforce","Perforce"],["ttc-global","TTC Global"],["city-of-brampton","City of Brampton"]];
-const ul=document.getElementById("logos");
-L.forEach(([s,n])=>{const li=document.createElement("li");const im=new Image();im.alt=n;im.loading="lazy";
-  im.onerror=()=>{const sp=document.createElement("span");sp.textContent=n;im.replaceWith(sp)};im.src="images/logos/"+s+".svg";li.appendChild(im);ul.appendChild(li)});
-document.querySelectorAll("video").forEach(v=>v.addEventListener("play",()=>document.querySelectorAll("video").forEach(o=>{if(o!==v)o.pause()})));
-}
+
+
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ const f=b.dataset.f;document.querySelectorAll('.case').forEach(c=>c.hidden=!(f==='all'||c.dataset.tags.includes(f)));}));
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function countUp(el,to,suffix=''){if(reduce){el.textContent=to.toLocaleString()+suffix;return}
+ const t0=performance.now(),dur=1600;(function f(t){const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,3);
+ el.textContent=Math.round(to*e).toLocaleString()+suffix;if(p<1)requestAnimationFrame(f)})(t0)}
+// hero ticket
+window.addEventListener('load',()=>{const t=document.getElementById('tracker');if(!t)return;const items=[...t.querySelectorAll('li')],d=document.getElementById('done'),f=document.getElementById('tfill');const still=matchMedia('(prefers-reduced-motion: reduce)').matches;items.forEach((li,i)=>setTimeout(()=>{li.classList.add('ok');d.textContent=i+1;f.style.width=((i+1)/items.length*100)+'%'},still?0:350+i*380))});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;
+ if(el.id==='bars'){el.querySelectorAll('.b').forEach(b=>b.style.height=b.dataset.h+'%')}
+ else if(el.dataset.count){countUp(el,+el.dataset.count,el.dataset.suffix||'')}
+ io.unobserve(el)}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>io.observe(el));
 </script>
-
-<dialog class="cs" id="case-summer" aria-labelledby="t-summer">
-  <div class="cs-top"><span>Case study 1 of 3 · Flagship conference</span><button class="cs-x" type="button" aria-label="Close case study">&times;</button></div>
-  <div class="cs-body">
-    <h2 id="t-summer">CQTA Summer Mega Event: a hackathon and a full-day conference on the same day</h2>
-    <p class="cs-sum">How I marketed the Canadian Quality &amp; Testing Association's biggest event of the year to a niche audience of quality engineering leaders, with five sponsors to look after at the same time.</p>
-    <img class="cs-hero" src="images/summer-group.jpg" alt="Full room of attendees at the CQTA Summer Mega Event" loading="lazy" width="1600" height="1067">
-    <div class="cs-facts"><div><b>Client</b><span>CQTA</span></div><div><b>Date</b><span>June 29, 2026</span></div><div><b>Venue</b><span>TELUS Harbour, Toronto</span></div><div><b>My role</b><span>Event Marketing Lead</span></div></div>
-
-    <h3>Context</h3>
-    <p>"AI in Canadian TestOps and DevOps: What's real, what's not?" ran from 11 AM to 7 PM, then an after-hours reception. The guest of honour was Hesham Fahmy, EVP, COO and CIO of TELUS, with keynotes from Canada Life and TCS, a leadership panel, and judges and mentors from BMO, TELUS, CIBC, TD, Accenture, Moneris and Digy4.</p>
-
-    <h3>The challenge</h3>
-    <ul>
-      <li>Five formats in one day: a hackathon, B2B mentorship sessions, two keynotes, a panel and prize distribution, each needing its own message.</li>
-      <li>Five sponsors (TELUS, Tricentis, Parasoft, Perforce and TTC Global), each expecting visibility before, during and after the event.</li>
-      <li>A small, specialised audience that only responds to relevant speakers and peers, on a limited ad budget.</li>
-    </ul>
-
-    <h3>What I did</h3>
-    <ul>
-      <li><b>Social campaign:</b> planned and designed 50+ posts: guest of honour, panelists, mentors, judges, sponsors, then urgency posts such as "early birds sold out".</li>
-      <li><b>Paid ads:</b> a four-week LinkedIn campaign (June 3–30) at CA$10 a day, targeted at quality engineering and tech leaders and driving to the event page.</li>
-      <li><b>Ticketing:</b> ran Eventbrite, including ticket tiers and an after-hours RSVP with its own promo code.</li>
-      <li><b>Sponsor emails:</b> complimentary ticket emails to each sponsor and co-marketing emails with Parasoft, Perforce, TTC Global and Tricentis.</li>
-      <li><b>Attendee emails:</b> an update with the agenda, hackathon timing and B2B sessions, then a thank-you with photos and a feedback form.</li>
-      <li><b>Wrap-up:</b> personal thank-you notes to sponsors and speakers, and a post-event report for CQTA.</li>
-    </ul>
-
-    <h3>Results</h3>
-    <div class="cs-kpis"><div><b>110</b><span>tickets sold on Eventbrite</span></div><div><b>CA$1.72</b><span>cost per click vs CA$5–12 LinkedIn average</span></div><div><b>0.67%</b><span>click-through rate vs 0.39–0.65% average</span></div><div><b>44,914</b><span>organic impressions during the campaign</span></div></div>
-    <p style="margin-top:12px" class="muted">Paid campaign: CA$268 spend, 23,374 impressions and 156 clicks. CQTA renewed my engagement for its 2027 and 2028 events.</p>
-
-    <div class="cs-gal"><img src="images/summer-hackathon.jpg" alt="Hackathon teams at work" loading="lazy" width="1000" height="663"><img src="images/summer-panel.jpg" alt="Leadership panel on stage" loading="lazy" width="1200" height="679"><img src="images/summer-booth-perforce.jpg" alt="Perforce sponsor booth" loading="lazy" width="1000" height="704"></div>
-
-    <h3>Tools</h3>
-    <div class="cs-tags"><span>Eventbrite</span><span>LinkedIn Ads</span><span>Brevo</span><span>HubSpot</span><span>Canva</span></div>
-    <p class="cs-learn"><b>What this shows:</b> I can run a multi-format event with several sponsors and still keep the campaign simple, measured and on budget.</p>
-  </div>
-</dialog>
-
-<dialog class="cs" id="case-exec" aria-labelledby="t-exec">
-  <div class="cs-top"><span>Case study 2 of 3 · Executive panel</span><button class="cs-x" type="button" aria-label="Close case study">&times;</button></div>
-  <div class="cs-body">
-    <h2 id="t-exec">"The Real AI Adoption Curve": filling a senior room, not a big one</h2>
-    <p class="cs-sum">For this event the goal was quality over volume: decision-makers who would value an honest conversation about the wins, failures and costs of AI.</p>
-    <img class="cs-hero" src="images/cqta-panel.webp" alt="Executive panel at The Real AI Adoption Curve" loading="lazy" width="1600" height="1066">
-    <div class="cs-facts"><div><b>Client</b><span>CQTA</span></div><div><b>Date</b><span>October 1, 2026</span></div><div><b>Venue</b><span>C Banquets, Mississauga</span></div><div><b>My role</b><span>Event Marketing Lead</span></div></div>
-
-    <h3>Context</h3>
-    <p>A 1–5 PM programme with speakers from Digy4, TD and TTC Global, an MC from Accenture, and panelists from Accenture, BMO, TTC Global and Thomson Reuters. The special guest was the CIO of the City of Brampton, and Invest Mississauga was the gold sponsor.</p>
-
-    <h3>The challenge</h3>
-    <ul>
-      <li>Senior leaders ignore generic event promotion. They come for the people in the room.</li>
-      <li>The final push had to happen in the last week, when most senior people decide.</li>
-    </ul>
-
-    <h3>What I did</h3>
-    <ul>
-      <li><b>Speaker-led positioning:</b> built every message around who would be in the room, not the event itself.</li>
-      <li><b>Six-email countdown in Brevo</b>, sent to segmented lists of past attendees, prospects, speakers and sponsors:</li>
-    </ul>
-    <ul class="cs-tl">
-      <li><b>4 days out</b> Announcement</li>
-      <li><b>3 days out</b> Special guest: "The CIO of Brampton is coming. Are you?"</li>
-      <li><b>2 days out</b> Full lineup, with eight speaker cards grouped by role</li>
-      <li><b>1 day out</b> Last chance</li>
-      <li><b>Event morning</b> Day-of reminder</li>
-      <li><b>Event night</b> Thank you</li>
-    </ul>
-    <ul>
-      <li><b>Social spotlights</b> for the special guest, each panelist and the gold sponsor, so the event stayed in people's feeds.</li>
-      <li><b>A two-minute promo video</b> cut from past CQTA footage and posted on LinkedIn.</li>
-      <li><b>A community discount code</b> placed above the fold in every email.</li>
-    </ul>
-
-    <h3>Results</h3>
-    <div class="cs-kpis"><div><b>50–60</b><span>senior leaders and CEOs in the room</span></div><div><b>6</b><span>automated emails in the countdown</span></div><div><b>8</b><span>speakers and panelists promoted</span></div><div><b>1</b><span>gold sponsor delivered</span></div></div>
-
-    <div class="cs-gal"><img src="images/cqta-keynote.webp" alt="Keynote at the October event" loading="lazy" width="1000" height="667"><img src="images/cqta-group.webp" alt="Group photo at the October event" loading="lazy" width="1000" height="750"><img src="images/cqta-post-special-guest.jpg" alt="Special guest social post" loading="lazy" width="900" height="900"></div>
-
-    <h3>Tools</h3>
-    <div class="cs-tags"><span>Brevo</span><span>HubSpot</span><span>Eventbrite</span><span>LinkedIn</span><span>Canva</span><span>Video editing</span></div>
-    <p class="cs-learn"><b>What this shows:</b> I can market to executives, where the right 50 people matter more than 500 sign-ups.</p>
-  </div>
-</dialog>
-
-<dialog class="cs" id="case-series" aria-labelledby="t-series">
-  <div class="cs-top"><span>Case study 3 of 3 · Event series</span><button class="cs-x" type="button" aria-label="Close case study">&times;</button></div>
-  <div class="cs-body">
-    <h2 id="t-series">From a first rooftop mixer to an official Toronto Tech Week partner</h2>
-    <p class="cs-sum">How I built a Toronto networking community for founders, tech professionals and investors, event by event, on ad budgets of CA$10 a day.</p>
-    <img class="cs-hero" src="images/bigbiz-lavelle-group.jpg" alt="Guests at a Big Business Networking Mixer" loading="lazy" width="1600" height="840">
-    <div class="cs-facts"><div><b>Organiser</b><span>BL Digital and Creatives</span></div><div><b>Period</b><span>July 2024 – Oct 2026</span></div><div><b>Venues</b><span>Lavelle, Parc Ave, Soluna</span></div><div><b>My role</b><span>Marketing Lead and host</span></div></div>
-
-    <h3>The challenge</h3>
-    <ul>
-      <li>No existing audience, no brand and almost no budget.</li>
-      <li>Every event had to sell tickets and also grow the community for the next one.</li>
-    </ul>
-
-    <h3>How it grew</h3>
-    <ul class="cs-tl">
-      <li><b>Jul 25, 2024</b> First event: a rooftop mixer for founders, tech professionals and investors</li>
-      <li><b>Nov 30, 2024</b> Big Business Networking Mixer launches at Lavelle; the first sells out</li>
-      <li><b>Mar 27, 2025</b> Lejeune Institute launch, a Black Founders and Entrepreneurs networking event</li>
-      <li><b>Apr 23, 2026</b> AI, Tech and Startups mixer at Parc Ave</li>
-      <li><b>May 28, 2026</b> Official Toronto Tech Week partner event at Soluna, 130+ guests</li>
-      <li><b>Oct 8, 2026</b> AI in Real Estate, Construction and Trade mixer at Soluna, 90+ guests</li>
-    </ul>
-
-    <h3>What I did</h3>
-    <ul>
-      <li><b>Brand and campaigns:</b> designed the event brand and social campaigns for each series.</li>
-      <li><b>Video:</b> promo videos (a venue walk-through and a phone-call-style teaser) and highlight reels to sell the next event.</li>
-      <li><b>Paid ads:</b> traffic campaigns at CA$10 a day in the 9–10 days before each event, sent straight to the ticket page.</li>
-      <li><b>Operations:</b> ticketing, venue bookings and dates with venue managers, and hosting on the night.</li>
-    </ul>
-
-    <h3>Results</h3>
-    <div class="cs-kpis"><div><b>100+</b><span>registrations per event</span></div><div><b>130+</b><span>guests at the Toronto Tech Week mixer</span></div><div><b>CA$0.73</b><span>average cost per click on ticket ads</span></div><div><b>1.42%</b><span>average click-through rate</span></div></div>
-    <p style="margin-top:12px" class="muted">Three mixers' ads: CA$320 total spend, 30,826 impressions and 437 clicks to ticket pages. Big Business mixers drew 80+ guests each.</p>
-
-    <div class="cs-gal"><img src="images/jul24-rooftop.jpg" alt="The first rooftop mixer, July 2024" loading="lazy" width="1024" height="768"><img src="images/lejeune-group.jpg" alt="Lejeune Institute launch guests" loading="lazy" width="1000" height="750"><img src="images/jul24-group.jpg" alt="Guests at a networking mixer" loading="lazy" width="1024" height="768"></div>
-
-    <h3>Tools</h3>
-    <div class="cs-tags"><span>Eventbrite and Luma</span><span>Meta Ads</span><span>Instagram and LinkedIn</span><span>Canva</span><span>Video editing</span></div>
-    <p class="cs-learn"><b>What this shows:</b> I can start an event programme from zero, grow it with small budgets, and handle everything from the first post to the night itself.</p>
-  </div>
-</dialog>
 <script>
-{
-const open=id=>{const d=document.getElementById(id);if(!d||d.open)return;d.showModal();document.documentElement.style.overflow="hidden";d.querySelector(".cs-body").scrollTop=0;d.scrollTop=0;history.replaceState(null,"","#"+id)};
-document.querySelectorAll("[data-open]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();open(a.dataset.open)}));
-document.querySelectorAll("dialog.cs").forEach(d=>{
-  d.querySelector(".cs-x").addEventListener("click",()=>d.close());
-  d.addEventListener("click",e=>{if(e.target===d)d.close()});
-  d.addEventListener("close",()=>{document.documentElement.style.overflow="";history.replaceState(null,"",location.pathname+location.search);d.querySelectorAll("video").forEach(v=>v.pause())});
-});
-if(location.hash.startsWith("#case-"))open(location.hash.slice(1));
-}
+(function(){var f=document.querySelectorAll('.mail .frame');function set(){f.forEach(function(e){e.style.setProperty('--fh',e.clientHeight+'px')})}set();addEventListener('resize',set)})();
+document.querySelectorAll('.carousel').forEach(c=>{const t=c.querySelector('.track2'),n=t.children.length,ct=c.querySelector('.count');
+ const idx=()=>Math.round(t.scrollLeft/t.clientWidth);
+ c.querySelectorAll('.cnav button').forEach(b=>b.addEventListener('click',()=>{const i=Math.min(n-1,Math.max(0,idx()+ +b.dataset.d));t.scrollTo({left:i*t.clientWidth,behavior:'smooth'})}));
+ t.addEventListener('scroll',()=>{ct.textContent=(idx()+1)+' / '+n});
+ t.addEventListener('keydown',e=>{if(e.key==='ArrowRight')c.querySelector('[data-d="1"]').click();if(e.key==='ArrowLeft')c.querySelector('[data-d="-1"]').click()});});
 </script>
+<script>
+(function(){
+ const F=[
+  {t:"Reach",d:"Put the event in front of the right people, through paid and organic channels at once.",l:["LinkedIn ads targeted by job title, and Facebook and Instagram ads in Meta Ads Manager","Organic LinkedIn posts on the client's page","Speakers and sponsors reshare their own spotlight posts","Partner communities and investor networks"],n:"23,374",p:"paid LinkedIn impressions at CA$1.72 a click for the Summer Mega Event, against a LinkedIn average of CA$5 to CA$12"},
+  {t:"Engage",d:"Give people reasons to care: the event page and a steady run of spotlights.",l:["Event page with title, date, venue and who it's for above the fold","Speaker, panelist, sponsor and special-guest spotlights","Short promo and highlight videos","Countdown posts timed to the email sequence"],n:"50+",p:"posts designed for the Summer Mega campaign: speaker reveals, judge cards, sponsor spotlights and countdowns"},
+  {t:"Outreach",d:"Reach people directly with segmented, automated email.",l:["Target lists built in LinkedIn Sales Navigator","Lists validated and segmented before any send","Sequences in Brevo: invite, spotlight, lineup, last chance","Personal invitations to high-value guests"],n:"25,000+",p:"contacts in the outreach database"},
+  {t:"Convert",d:"Turn interest into tickets, with nothing standing in the way.",l:["One ticketing page on Eventbrite or Luma that every channel points to","Community discount codes, such as 15% off for the CQTA community","Last-chance and day-of emails","Sales tracked against capacity"],n:"110",p:"Summer Mega tickets sold, with the biggest spike June 23 to 25 from urgency posts and last-chance emails"},
+  {t:"Retain",d:"The event ends, the relationship doesn't. Every attendee starts the next funnel warm.",l:["Same-night thank-you email with photos and a feedback form","Highlight posts that tag speakers and sponsors","Attendees added to the next event's list","Sponsor recap for renewals"],n:"Every quarter",p:"starts with a warm audience from the last event"}
+ ];
+ const btns=[...document.querySelectorAll('.funnel button')],panel=document.getElementById('fpanel'),cols=['--plum','--rose','--teal','--indigo','--gold'];
+ if(!panel)return;
+ function show(i){btns.forEach((b,j)=>b.setAttribute('aria-selected',j===i));const f=F[i];
+  panel.style.borderTopColor='var('+cols[i]+')';
+  panel.innerHTML='<p class="rtag" style="color:var('+cols[i]+')">Layer '+(i+1)+' of 5</p><h3>'+f.t+'</h3><p>'+f.d+'</p><ul>'+f.l.map(x=>'<li>'+x+'</li>').join('')+'</ul><div class="fproof"><b style="color:var('+cols[i]+')">'+f.n+'</b><span>'+f.p+'</span></div>';}
+ btns.forEach((b,i)=>{b.addEventListener('click',()=>show(i));b.addEventListener('keydown',e=>{const k={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(k){e.preventDefault();const n=(i+k+5)%5;btns[n].focus();show(n)}})});
+ show(0);
+})();
+function tabset(sel,attr,onShow){
+ const tabs=[...document.querySelectorAll(sel)];
+ tabs.forEach(t=>t.addEventListener('click',()=>{const v=t.dataset[attr];tabs.forEach(x=>x.setAttribute('aria-selected',x===t));onShow(v,t)}));
+}
+tabset('.mtabs button','m',v=>document.querySelectorAll('.mslide').forEach(s=>s.hidden=s.dataset.m!==v));
+const urls=['q-screen.ai','','','lejeuneinstitute.ca','thinkingnorth.com'];
+tabset('.btabs button','b',v=>{document.querySelectorAll('.bview img').forEach(i=>i.hidden=i.dataset.b!==v);const bv=document.querySelector('.bview');if(bv)bv.scrollTop=0;const u=document.querySelector('.burl');if(u)u.textContent=urls[+v]});
+</script>
+
 </body>
 </html>
