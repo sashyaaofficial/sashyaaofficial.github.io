@@ -43,12 +43,12 @@ section{padding:clamp(72px,9vw,120px) 0}
 nav{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.9);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
 .mark{font-family:var(--serif);font-size:21px;text-decoration:none;letter-spacing:-.01em}
-nav ul{display:flex;align-items:center;gap:28px;list-style:none;margin:0;padding:0}
+nav ul{display:flex;align-items:center;gap:24px;list-style:none;margin:0;padding:0}
 nav ul a{text-decoration:none;font-size:15px;color:var(--mute)}
 nav ul a:hover{color:var(--ink)}
 nav .cv{color:#fff;background:var(--ink);padding:9px 18px;border-radius:99px}
 nav .cv:hover{color:#fff;background:var(--acc)}
-@media (max-width:820px){nav ul li:not(:last-child){display:none}}
+@media (max-width:820px){nav ul li:not(:last-child):not(.keep){display:none}nav ul{gap:18px}}
 </style>
 <nav aria-label="Main">
   <div class="wrap">
@@ -56,6 +56,8 @@ nav .cv:hover{color:#fff;background:var(--acc)}
     <ul>
       <li><a href="#work">Work</a></li>
       <li><a href="#coordination">How I work</a></li>
+      <li class="keep"><a href="design.html">Design</a></li>
+      <li class="keep"><a href="videos.html">Videos</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#toolkit">Toolkit</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -287,7 +289,7 @@ th{font-weight:600;font-size:13px;color:var(--mute)}
           <li>A 16-page wholesale catalogue for Almas Lighting</li>
           <li>Branding and packaging for Blush sparkling juice</li>
         </ul>
-        <p class="links"><a href="https://lejeuneinstitute.ca" target="_blank" rel="noopener">lejeuneinstitute.ca →</a><a href="https://thinkingnorth.com" target="_blank" rel="noopener">thinkingnorth.com →</a></p>
+        <p class="links"><a href="design.html"><b>See all design work →</b></a><a href="https://lejeuneinstitute.ca" target="_blank" rel="noopener">lejeuneinstitute.ca →</a><a href="https://thinkingnorth.com" target="_blank" rel="noopener">thinkingnorth.com →</a></p>
       </div>
       <div class="media g2">
         <figure class="plate wide"><img src="images/design-lejeune-website.jpg" alt="Lejeune Institute website" width="1600" height="1158" loading="lazy"><figcaption>Lejeune Institute website</figcaption></figure>
@@ -308,6 +310,7 @@ th{font-weight:600;font-size:13px;color:var(--mute)}
           <li>Speaker interviews and highlights for CQTA</li>
           <li>Brand films: <a href="https://vimeo.com/1087630527" target="_blank" rel="noopener">Jackson-Triggs</a>, <a href="https://vimeo.com/1087632596" target="_blank" rel="noopener">Austropical</a> and <a href="https://vimeo.com/1118540262" target="_blank" rel="noopener">Digy4 testimonials</a></li>
         </ul>
+        <p class="links"><a href="videos.html"><b>See all videos →</b></a></p>
       </div>
       <div class="media g3">
         <figure class="plate tall"><video src="videos/promo-ai-real-estate.mp4" poster="images/promo-ai-real-estate-poster.jpg" controls playsinline preload="none" aria-label="AI in Real Estate mixer promo"></video><figcaption>Event promo</figcaption></figure>
@@ -355,7 +358,7 @@ th{font-weight:600;font-size:13px;color:var(--mute)}
     <div class="intro">
       <span class="lbl">Design gallery</span>
       <h2>A few more pieces</h2>
-      <p>Event banners, campaign posts and investor content I designed for clients, mostly in Canva and Adobe Creative Cloud.</p>
+      <p>Event banners, campaign posts and investor content I designed for clients, mostly in Canva and Adobe Creative Cloud. <a href="design.html" style="color:var(--acc);text-underline-offset:3px">See the full design archive →</a></p>
     </div>
     <div class="gal">
       <figure class="w"><img src="images/event-ai-real-estate.jpg" alt="Event banner for the AI in Real Estate networking event" width="1400" height="787" loading="lazy"><figcaption>Event banner · AI in Real Estate</figcaption></figure>
